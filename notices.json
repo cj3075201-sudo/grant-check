@@ -1,7 +1,7 @@
 {
  "generatedAt": "2026-10-25T00:00:00+09:00",
  "builtAt": "2026-11-09T12:53:22",
- "source": "판정 시험 v3 게임 공고 39건(2026) + supplement.json + 11/20 새 공고 7건",
+ "source": "판정 시험 v3 게임 공고 39건(2026) + supplement.json + 11/20 새 공고 7건 + 12/6 새 공고 3건",
  "notices": [
   {
    "id": "g2",
@@ -6088,7 +6088,340 @@
    },
    "chk": null,
    "collectedAt": "2026-11-20T12:20:47+09:00"
+  },
+  {
+   "id": "s179891",
+   "dummy": false,
+   "title": "dcamp global Gateway x GENDA Capital",
+   "org": "재단법인 은행권청년창업재단",
+   "deadline": "2026-12-14",
+   "deadlineTime": null,
+   "deadlineText": null,
+   "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891",
+   "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891",
+   "contact": null,
+   "documents": null,
+   "benefit": "GENDA Capital 온라인·대면 투자 미팅 및 후속 투자 검토, GENDA 그룹 사업 협력 기회, 일본 진출 피칭 지원",
+   "ex": {
+    "종류": {
+     "값": "실질"
+    },
+    "사업자": {
+     "값": "불명"
+    },
+    "분야": {
+     "원문": "Seed~Series A 단계 엔터테인먼트 분야 스타트업 / AI, XR, 게임 플랫폼 등 엔터테인먼트 기술",
+     "제한": "명시적한정",
+     "게임": "포함"
+    },
+    "소속": {
+     "값": "없음",
+     "내용": ""
+    },
+    "신분": {
+     "값": "불명",
+     "내용": "Seed~Series A 단계 스타트업(일반기업)"
+    },
+    "성별": {
+     "값": "무관"
+    },
+    "지역": {
+     "값": "무관",
+     "지역명": []
+    },
+    "인원": {
+     "상한": null,
+     "하한": null
+    },
+    "연령": {
+     "최소": null,
+     "최대": null
+    },
+    "기타의무": [
+     {
+      "종류": "출석",
+      "내용": "온라인 및 대면 투자 미팅 참석 가능해야 함",
+      "ev": [
+       {
+        "text": "온라인 및 대면 투자 미팅 참석 가능 기업",
+        "source": "본문",
+        "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+       }
+      ]
+     },
+     {
+      "종류": "기타",
+      "내용": "영문 또는 일본어 IR자료 제출 필수",
+      "ev": [
+       {
+        "text": "영문 또는 일본어 IR자료 제출 필수",
+        "source": "본문",
+        "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+       }
+      ]
+     }
+    ],
+    "공고글부족": false,
+    "혜택": "GENDA Capital 온라인·대면 투자 미팅 및 후속 투자 검토, GENDA 그룹 사업 협력 기회, 일본 진출 피칭 지원"
+   },
+   "ev": {
+    "종류": [
+     {
+      "text": "GENDA Capital 투자 상담 및 일본 진출 지원",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+     },
+     {
+      "text": "후속 투자 검토 및 논의 기회 제공",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+     }
+    ],
+    "사업자": [
+     {
+      "text": "Seed~Series A 단계 엔터테인먼트 분야 스타트업",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+     }
+    ],
+    "분야": [
+     {
+      "text": "Seed~Series A 단계 엔터테인먼트 분야 스타트업",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+     },
+     {
+      "text": "AI, XR, 게임 플랫폼 등 엔터테인먼트 기술",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+     },
+     {
+      "text": "캐릭터, 콘텐츠 유통, 팬 커뮤니티, 굿즈",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+     }
+    ],
+    "소속": [],
+    "신분": [
+     {
+      "text": "Seed~Series A 단계 엔터테인먼트 분야 스타트업",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+     }
+    ],
+    "성별": [],
+    "지역": [],
+    "인원": [],
+    "연령": []
+   },
+   "chk": null,
+   "collectedAt": "2026-12-06T00:58:37+09:00"
+  },
+  {
+   "id": "bPBLN_000000000122428",
+   "dummy": false,
+   "title": "2026년 콘텐츠 기업 노무 컨설팅 참가기업 모집 공고",
+   "org": "한국콘텐츠진흥원",
+   "deadline": null,
+   "deadlineTime": null,
+   "deadlineText": "예산 소진시까지",
+   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428",
+   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428",
+   "contact": null,
+   "documents": null,
+   "benefit": "기업별 기초진단 및 맞춤형 노무 종합컨설팅(최대 5회), 결과보고서 및 상시·사후 상담 (참가비용 전액 지원)",
+   "ex": {
+    "종류": {
+     "값": "서비스"
+    },
+    "사업자": {
+     "값": "필요"
+    },
+    "분야": {
+     "원문": "콘텐츠 기업 : 방송, 출판, 만화, 음악, 게임, 애니메이션, 캐릭터, 콘텐츠솔루션, 공연 등",
+     "제한": "명시적한정",
+     "게임": "포함"
+    },
+    "소속": {
+     "값": "없음",
+     "내용": ""
+    },
+    "신분": {
+     "값": "특정신분필수",
+     "내용": "콘텐츠 기업(개인/법인사업자), 중소기업"
+    },
+    "성별": {
+     "값": "무관"
+    },
+    "지역": {
+     "값": "무관",
+     "지역명": []
+    },
+    "인원": {
+     "상한": null,
+     "하한": null
+    },
+    "연령": {
+     "최소": null,
+     "최대": null
+    },
+    "기타의무": [],
+    "공고글부족": false,
+    "혜택": "기업별 기초진단 및 맞춤형 노무 종합컨설팅(최대 5회), 결과보고서 및 상시·사후 상담 (참가비용 전액 지원)"
+   },
+   "ev": {
+    "종류": [
+     {
+      "text": "기업별 기초진단, 수요 맞춤형 노무 종합컨설팅 제공(기업별 최대 5회 예정)",
+      "source": "본문",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428"
+     },
+     {
+      "text": "※ 참가비용 전액 지원",
+      "source": "첨부",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428"
+     }
+    ],
+    "사업자": [
+     {
+      "text": "지원대상 : 콘텐츠 기업(개인/법인사업자)",
+      "source": "첨부",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428"
+     },
+     {
+      "text": "중소기업기본법 시행령 제8조에 따른 중소기업이 아닌 경우 신청 불가",
+      "source": "본문",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428"
+     }
+    ],
+    "분야": [
+     {
+      "text": "※ 콘텐츠 기업 : 방송, 출판, 만화, 음악, 게임, 애니메이션, 캐릭터, 콘텐츠솔루션, 공연 등",
+      "source": "본문",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428"
+     },
+     {
+      "text": "적합성(콘텐츠 기업 여부 등) 검토",
+      "source": "첨부",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428"
+     }
+    ],
+    "소속": [],
+    "신분": [
+     {
+      "text": "지원대상 : 콘텐츠 기업(개인/법인사업자)",
+      "source": "첨부",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428"
+     }
+    ],
+    "성별": [],
+    "지역": [],
+    "인원": [],
+    "연령": []
+   },
+   "chk": null,
+   "collectedAt": "2026-12-06T00:58:37+09:00"
+  },
+  {
+   "id": "bPBLN_000000000128246",
+   "dummy": false,
+   "title": "2026년 12월 문화산업특화보증 공고",
+   "org": "한국콘텐츠진흥원",
+   "deadline": "2026-12-18",
+   "deadlineTime": null,
+   "deadlineText": "2026-12-01 ~ 2026-12-18",
+   "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246",
+   "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246",
+   "contact": null,
+   "documents": null,
+   "benefit": "콘텐츠 기획·제작 자금 보증 최대 10억원 지원",
+   "ex": {
+    "종류": {
+     "값": "실질"
+    },
+    "사업자": {
+     "값": "필요"
+    },
+    "분야": {
+     "원문": "업종(분야) : 게임, 방송(드라마‧예능), 애니메이션, 영화, 음악, 공연(뮤지컬‧ 콘서트), 만화, 출판, 캐릭터 9개 분야",
+     "제한": "명시적한정",
+     "게임": "포함"
+    },
+    "소속": {
+     "값": "없음",
+     "내용": ""
+    },
+    "신분": {
+     "값": "특정신분필수",
+     "내용": "문화콘텐츠 제작사(문화산업전문회사 제외)"
+    },
+    "성별": {
+     "값": "무관"
+    },
+    "지역": {
+     "값": "무관",
+     "지역명": []
+    },
+    "인원": {
+     "상한": null,
+     "하한": null
+    },
+    "연령": {
+     "최소": null,
+     "최대": null
+    },
+    "기타의무": [],
+    "공고글부족": false,
+    "혜택": "콘텐츠 기획·제작 자금 보증 최대 10억원 지원"
+   },
+   "ev": {
+    "종류": [
+     {
+      "text": "지원금액 (보증한도 ) : 최대 10억 원 (평가등급 등에 따라 상이 )",
+      "source": "첨부",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246"
+     }
+    ],
+    "사업자": [
+     {
+      "text": "신청대상 : 문화콘텐츠 제작사(문화산업전문회사 제외)",
+      "source": "첨부",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246"
+     },
+     {
+      "text": "지원 대상 칸: 중소기업",
+      "source": "본문",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246"
+     }
+    ],
+    "분야": [
+     {
+      "text": "업종(분야) : 게임, 방송(드라마‧예능), 애니메이션, 영화, 음악, 공연(뮤지컬‧ 콘서트),",
+      "source": "본문",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246"
+     },
+     {
+      "text": "오락실용 아케이드 게임, 농구, 뽑기, 고포류, 디지털 자산(NFT, 블록체인, 코인, P2E 등)",
+      "source": "첨부",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246"
+     }
+    ],
+    "소속": [],
+    "신분": [
+     {
+      "text": "신청대상 : 문화콘텐츠 제작사(문화산업전문회사 제외)",
+      "source": "첨부",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246"
+     }
+    ],
+    "성별": [],
+    "지역": [],
+    "인원": [],
+    "연령": []
+   },
+   "chk": null,
+   "collectedAt": "2026-12-06T00:58:37+09:00"
   }
  ],
- "freshAt": "2026-11-20T12:20:47+09:00"
+ "freshAt": "2026-12-06T00:58:37+09:00"
 }
