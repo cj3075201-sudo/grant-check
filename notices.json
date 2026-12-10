@@ -12,8 +12,29 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070007&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "지역콘텐츠진흥팀 · 061-900-6476 · chae1226@kocca.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "사업신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "직접참여인력 및 이해관계자 리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "콘텐츠지원사업 지원요건 체크리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "개인정보 수집·이용·제공 동의서",
+     "group": "꼭 낼"
+    }
+   ],
    "benefit": "게임센터 테스트베드 시설·장비 고도화 사업비 지원(과제당 90백만원)",
    "ex": {
     "종류": {
@@ -100,7 +121,69 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "공고문에 명시된 12개 지역 글로벌 게임센터 운영(수행)기관만 신청 가능",
+    "ev": [
+     {
+      "text": "※본 사업은 공고문에 명시된 12개 지역 글로벌 게임센터 운영(수행)기관에 한해 접수가 가능합니다.",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070007&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "테스트베드 시설 · 장비 최신화 사업비 지원",
+     "ev": [
+      {
+       "text": "주요내용: 게임센터 테스트베드 시설 및 장비 최신화를 위한 사업비 지원",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070007&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "12개 지역 글로벌 게임센터 운영(수행)기관만 접수",
+     "ev": [
+      {
+       "text": "본 사업은 공고문에 명시된 12개 지역 글로벌 게임센터 운영(수행)기관에 한해 접수가 가능합니다.",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070007&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "테스트베드 고도화 · 공간 리모델링 분야",
+     "ev": [
+      {
+       "text": "테스트베드 고도화, 공간 리모델링을 통한 최신 게임개발 환경 조성(하드웨어 최신화, 공간 개선 등)",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070007&menuNo=204104"
+      }
+     ]
+    },
+    "소속": {
+     "text": "12개 지역 글로벌 게임센터 운영(수행)기관 소속 필수",
+     "ev": [
+      {
+       "text": "본 사업은 공고문에 명시된 12개 지역 글로벌 게임센터 운영(수행)기관에 한해 접수가 가능합니다.",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070007&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "전국 12개 지역 글로벌 게임센터 대상",
+     "ev": [
+      {
+       "text": "지원대상: 전국 12개 지역 글로벌 게임센터",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070007&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g3",
@@ -111,8 +194,44 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00034001&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "e나라도움 고객센터 · 1670-9595",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "신청서 및 수행계획서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "사업비 산출내역서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "콘텐츠지원사업 지원요건 체크리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "직접참여인력 및 이해관계자 리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "개인정보 수집·이용·제공동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "사업자등록증 사본",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "비영리법인 증빙서류",
+     "group": "꼭 낼"
+    }
+   ],
    "benefit": "플랫폼기관 운영비 지원(기관당 최대 4억원)",
    "ex": {
     "종류": {
@@ -198,7 +317,54 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "게임 분야 비영리법인 · 산학협력단 · 공공기관 대상, 영리법인 제외",
+    "ev": [
+     {
+      "text": "게임 분야의 전문성과 네트워크를 확보한 협회·재단법인 등 민법 및 개별법률에 따라 설립된 국내 비영리법인, 산업교육진흥 및 산학연협력촉진에 관한 법률에 따른 산학협력단(법인), 지방자치단체 출자·출연기관 등 공공기관",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00034001&menuNo=204104"
+     },
+     {
+      "text": "▶ (지원제외대상) 주식회사 등 영리법인, 유사 사업으로 타 정부지원금을 중복수혜 중인 기관, 보조금 관련 법령 위반으로 제재중인 기관",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00034001&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "사업자": {
+     "text": "사업자등록증 사본 제출 필요",
+     "ev": [
+      {
+       "text": "6) 사업자등록증 사본",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00034001&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임 분야 전문성 · 네트워크 확보 기관 대상",
+     "ev": [
+      {
+       "text": "게임 분야의 전문성과 네트워크를 확보한 협회·재단법인 등 민법 및 개별법률에 따라 설립된 국내 비영리법인",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00034001&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "비영리법인 · 산학협력단 · 공공기관 대상",
+     "ev": [
+      {
+       "text": "게임 분야의 전문성과 네트워크를 확보한 협회·재단법인 등 민법 및 개별법률에 따라 설립된 국내 비영리법인, 산업교육진흥 및 산학연협력촉진에 관한 법률에 따른 산학협력단(법인), 지방자치단체 출자·출연기관 등 공공기관",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00034001&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g4",
@@ -209,8 +375,51 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070006&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "지역콘텐츠진흥팀 · 061-900-6476 · chae1226@kocca.kr / e나라도움 상담센터 · 1670-9595",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "사업신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "콘텐츠지원사업 지원요건 체크리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "개인정보 수집·이용·제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "직접참여인력 및 이해관계자 리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "과제신청개요 및 참여인력 과제참여 현황",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "사업자등록증 사본",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "기타증빙(우대서류)",
+     "group": "해당되면",
+     "note": "지역 글로벌 게임센터 입주 경력 증빙"
+    },
+    {
+     "id": "a8",
+     "name": "게임 참고 영상",
+     "group": "해당되면",
+     "note": "선택"
+    }
+   ],
    "benefit": "웹툰 IP 연계 게임 제작비 최대 3억원 및 협업사 프로젝트 관리 지원",
    "ex": {
     "종류": {
@@ -308,7 +517,74 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "게임 개발 능력이 있는 국내 중소기업(법인 또는 개인사업자) 대상",
+    "ev": [
+     {
+      "text": "국내 사업자 중 중소기업 지원 가능(협약체결 시 중소기업확인서(중소벤처기업부 발급) 확인 예정)",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070006&menuNo=204104"
+     },
+     {
+      "text": "전국형: 게임콘텐츠 개발 경험이 있거나 개발 할 수 있는 능력이 있는 국내 법인 또는 개인사업자 ※지역 게임사도 &#39;전국형&#39; 지원 가능",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070006&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "지역형 RPG 등 1개사, 캐주얼 및 전략 등 3개사 지원",
+     "ev": [
+      {
+       "text": "지역형: (RPG 등) 1개사 X 최대 3억원, (캐주얼 및 전략 등) 3개사 X 최대 2억원",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070006&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "게임 개발 경험·능력 있는 국내 법인 또는 개인사업자",
+     "ev": [
+      {
+       "text": "게임콘텐츠 개발 경험이 있거나 개발 할 수 있는 능력이 있는 국내 법인 또는 개인사업자",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070006&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "네이버 웹툰 IP 활용 게임 제작 기업 대상",
+     "ev": [
+      {
+       "text": "제시된 네이버 웹툰 IP를 활용한 게임콘텐츠를 제작해 해외시장 진출을 목표로 하는 기업",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070006&menuNo=204104"
+      }
+     ]
+    },
+    "지역": {
+     "text": "전국형은 지역 제한 없는 국내 사업자 대상",
+     "ev": [
+      {
+       "text": "전국형: 게임콘텐츠 개발 경험이 있거나 개발 할 수 있는 능력이 있는 국내 법인 또는 개인사업자",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070006&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "협약기간 내 일 평균 30분 플레이 기준 콘텐츠 구현 필요",
+     "ev": [
+      {
+       "text": "협약기간(‘26년 11월 30일까지) 내 초기 이용자의 플레이 지속 여부를 확인할 수 있는 콘텐츠(일 평균 30분 플레이 기준)를 구현하여야 함",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00070006&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g5",
@@ -319,8 +595,65 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00109001&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "061-900-6515 · entropylife@kocca.kr / e나라도움 상담센터 · 1670-9595",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "과제신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "사업계획서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "사업비 세부 산출내역서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "지원사업 참가기준 체크리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "사업자부담금 확약서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "직접참여인력 및 이해관계자 리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "참여인력 이력",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "개인정보 수집‧이용‧제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a9",
+     "name": "사업자등록증 사본",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a10",
+     "name": "기타증빙",
+     "group": "해당되면",
+     "note": "선택"
+    },
+    {
+     "id": "a11",
+     "name": "성희롱 예방교육 이수 결과보고서",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "기관 당 190백만원 지원(이스포츠 전문인력 양성 교육 운영)",
    "ex": {
     "종류": {
@@ -423,7 +756,74 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "이스포츠 교육과정 운영 학교 · 연구기관 · 비영리법인 등 양성 가능 기관 대상",
+    "ev": [
+     {
+      "text": "이스포츠 진흥에 관한 법률 시행령 제6조제1항을 만족하는 기관 중, 이스포츠 산업 인력의 단계별 성장을 지원하기 위해 예비 인력의 실무 역량 강화 또는 현업 종사자의 직무 향상 교육이 가능한 기관",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00109001&menuNo=204104"
+     },
+     {
+      "text": "「고등교육법」 제2조에 따른 학교 중 이스포츠 관련 교육과정을 운영하고 있는 학교",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00109001&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "총 5개 기관 내외 지원",
+     "ev": [
+      {
+       "text": "총 5개 기관 내외(기관 당 190백만원 지원)",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00109001&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "이스포츠 진흥법 시행령 제6조제1항 충족 기관",
+     "ev": [
+      {
+       "text": "이스포츠 진흥에 관한 법률 시행령 제6조제1항을 만족하는 기관",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00109001&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "이스포츠 실무 중심 전문 인력 양성 분야",
+     "ev": [
+      {
+       "text": "이스포츠 산업 현장에서 필요로 하는 실무 중심의 전문 인력 양성",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00109001&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "이스포츠 교육과정 운영 고등교육법상 학교",
+     "ev": [
+      {
+       "text": "「고등교육법」 제2조에 따른 학교 중 이스포츠 관련 교육과정을 운영하고 있는 학교",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00109001&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "총사업비의 10% 이상 자부담 편성 필수",
+     "ev": [
+      {
+       "text": "자부담 금액 총사업비(지원금+자부담금)의 10% 이상 편성 필수",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00109001&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g6",
@@ -434,8 +834,24 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108003&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "e나라도움 상담센터 · 1670-9595",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "자격증 사본",
+     "group": "해당되면"
+    },
+    {
+     "id": "a2",
+     "name": "수료증 사본",
+     "group": "해당되면"
+    },
+    {
+     "id": "a3",
+     "name": "세부 사업비 산출내역서",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "AI 기반 게임 핵심플레이 요소 제작 인건비, 소프트웨어, AI 클라우드 비용 등 지원금",
    "ex": {
     "종류": {
@@ -510,7 +926,39 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "게임을 기획 · 개발하는 법인 사업자 대상",
+    "ev": [
+     {
+      "text": "ㅇ 지원대상 : 게임을 기획, 개발하는 법인 사업자",
+      "source": "첨부",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108003&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "AI 기반 핵심플레이 요소 제작 인건비 · SW · 클라우드 비용 지원",
+     "ev": [
+      {
+       "text": "AI 기반 핵심플레이 요소* 제작을 위한 인건비 지원 및 게임 개발 필수 소프트웨어, AI 클라우드 비용 등",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108003&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "AI 활용 게임개발 분야",
+     "ev": [
+      {
+       "text": "AI 활용 게임개발 지원을 통해 국내 게임산업의 경쟁력 강화 및 신성장 동력 마련 추진",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108003&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g7",
@@ -521,8 +969,24 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108002&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "e나라도움 상담센터 · 1670-9595",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "자격증 사본",
+     "group": "해당되면"
+    },
+    {
+     "id": "a2",
+     "name": "수료증 사본",
+     "group": "해당되면"
+    },
+    {
+     "id": "a3",
+     "name": "세부 사업비 산출내역서",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "상용화 버전 기능성 게임 빌드 개발 제작 지원금(2회 분할 지급)",
    "ex": {
     "종류": {
@@ -597,7 +1061,44 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "게임을 기획 · 개발하는 법인 사업자 대상, 개인사업자 참여 불가",
+    "ev": [
+     {
+      "text": "ㅇ 지원대상 : 게임을 기획, 개발하는 법인 사업자",
+      "source": "첨부",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108002&menuNo=204104"
+     },
+     {
+      "text": "A. 모든 제작지원 분야에 개인사업자는 참여가 불가합니다.",
+      "source": "첨부",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108002&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "상용화 버전 게임 빌드 개발 제작 지원",
+     "ev": [
+      {
+       "text": "상용화 버전 게임 빌드 개발을 위한 제작 지원",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108002&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "사회적 기여가 결합된 목적성 게임 제작",
+     "ev": [
+      {
+       "text": "게임의 재미요소와 교육, 기부, 사회적 문제해결 등 사회적 기여가 결합된 목적성 게임제작지원",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108002&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g8",
@@ -608,8 +1109,45 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108001&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "061-900-6322 · 061-900-6328 · 061-900-6325",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "과제신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "콘텐츠지원사업 지원요건 체크리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "개인정보 수집·이용·제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "과제신청개요 및 참여인력 과제참여 현황",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "직접참여인력 및 이해관계자 리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "사업자등록증 사본",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "게임 관련 수상실적, 자격검정자격증, 게임인재원 수료증",
+     "group": "해당되면",
+     "note": "해당 시"
+    }
+   ],
    "benefit": "게임콘텐츠 제작에 필요한 인건비 등 개발비 및 출시 마케팅·번역·QA 지원금",
    "ex": {
     "종류": {
@@ -690,7 +1228,59 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "게임콘텐츠 개발 능력 있는 중소기업 대상 · 개인사업자 지원 불가",
+    "ev": [
+     {
+      "text": "ㅇ 지원대상 : 게임콘텐츠 개발 경험이 있거나 개발할 수 있는 능력이 있는 중소기업 지원 가능(개인사업자 지원 불가)",
+      "source": "첨부",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108001&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "개발형은 인건비 등 개발비 지원",
+     "ev": [
+      {
+       "text": "* 개발형: 게임콘텐츠 제작에 필요한 인건비 등 개발비 지원",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108001&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "중소 게임기업 대상",
+     "ev": [
+      {
+       "text": "중소 게임기업에 대한 게임콘텐츠 제작 지원",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108001&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임콘텐츠 제작 · 컨설팅 · 홍보마케팅 지원",
+     "ev": [
+      {
+       "text": "중소 게임기업에 대한 게임콘텐츠 제작 지원 및 컨설팅, 홍보마케팅 등 다각적인 지원",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108001&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "중소 게임기업 대상",
+     "ev": [
+      {
+       "text": "중소 게임기업에 대한 게임콘텐츠 제작 지원",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=126D00108001&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g9",
@@ -772,7 +1362,43 @@
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108003&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
    "contact": null,
-   "documents": null,
+   "documents": [
+    {
+     "id": "a1",
+     "name": "참가지원신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "직접참여인력 및 이해관계자 리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "개인정보 수집·이용·제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "국세,지방세,4대보험 납세/완납증명서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "개발 게임 시연 영상",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "중소기업확인서",
+     "group": "꼭 낼"
+    }
+   ],
    "benefit": "맞춤형 이용자평가(최소 20명 평가단) 및 분야별 평가 보고서 제공",
    "ex": {
     "종류": {
@@ -868,7 +1494,59 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "국내 중소게임기업이 개발 중이거나 서비스 운영 중인 게임 대상",
+    "ev": [
+     {
+      "text": "국내 중소게임기업이 개발 중인 게임이나, 서비스 운영 중인 게임",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108003&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "개별 맞춤형 이용자평가 지원",
+     "ev": [
+      {
+       "text": "희망업체 대상 개별 맞춤형 이용자평가 추진",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108003&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "사업자등록증 제출 필요",
+     "ev": [
+      {
+       "text": "사업자등록증",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108003&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "개발 중이거나 서비스 운영 중인 게임 대상",
+     "ev": [
+      {
+       "text": "국내 중소게임기업이 개발 중인 게임이나, 서비스 운영 중인 게임",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108003&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "국내 중소게임기업 대상",
+     "ev": [
+      {
+       "text": "국내 중소게임기업이 개발 중인 게임이나, 서비스 운영 중인 게임",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108003&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g11",
@@ -879,7 +1557,7 @@
    "deadlineTime": "11:00",
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034008&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": "한국콘텐츠진흥원 담당 부서(공고문 문의처 참고)",
+   "contact": "게임기반조성팀 · 031-759-2016",
    "documents": [
     {
      "id": "d1",
@@ -1119,7 +1797,109 @@
     ],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "창업 준비 중이거나 창업 5년 미만인 게임 개발사 대상",
+    "ev": [
+     {
+      "text": "창업 준비 중 또는 공고일 현재 창업 5년 미만의 게임 개발사",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034008&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "임대료 · 관리비 전액 지원",
+     "ev": [
+      {
+       "text": "임대료 및 관리비 전액 지원",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034008&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "미창업자는 입주 후 1년 이내 사업자등록 가능자",
+     "ev": [
+      {
+       "text": "공고일 현재 창업(사업자등록 또는 법인설립 등기)을 하지 않은 자로 입주 후 1년 이내 사업자등록 가능자",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034008&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "창업 준비 중 또는 창업 5년 미만 게임 개발사",
+     "ev": [
+      {
+       "text": "창업 준비 중 또는 공고일 현재 창업 5년 미만의 게임 개발사",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034008&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "예비창업자(1인) 또는 예비창업팀(4인 내외)",
+     "ev": [
+      {
+       "text": "예비창업자(1인) 또는 예비창업팀(4인 내외)",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034008&menuNo=204104"
+      }
+     ]
+    },
+    "인원": {
+     "text": "4인 내외 기업(팀) 신청 가능",
+     "ev": [
+      {
+       "text": "4인 내외 기업(팀)도 신청 가능하며, 4인 초과 인원의 입주 공간은 접수 규모 및 공석 현황에 따라 변동 가능",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034008&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "입주 후 1년 이내 사업자등록 필수",
+     "ev": [
+      {
+       "text": "입주 후 1년 이내 사업자등록 필수",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034008&menuNo=204104"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "근무 인력 입주기간 내 60% 이상 출석 의무",
+     "ev": [
+      {
+       "text": "신청서 내 근무 인력은 입주기간 내 60% 이상 의무 출석",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034008&menuNo=204104"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "계약 후 30일 이내 입주 · 본사 주소지 이전",
+     "ev": [
+      {
+       "text": "입주계약 체결 후, 30일 이내에 입주 및 사업자등록증 상 본사 사무실 주소지를 글로벌게임허브센터로 이전 필수",
+       "source": "첨부",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034008&menuNo=204104"
+      }
+     ]
+    },
+    "의무3": {
+     "text": "입주 계약 시 보증금(3개월분) 납입 필수",
+     "ev": [
+      {
+       "text": "입주 계약 시 보증금(임대료 및 관리비 3개월분) 납입 필수",
+       "source": "첨부",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034008&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g12",
@@ -1130,8 +1910,39 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108002&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "illyu1@kocca.kr · gstar@jenc.co",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "참가지원 신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "시연빌드",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "직접참여인력 및 이해관계자리스트(엑셀)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "개인정보 수집·이용·제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "국세 및 지방세 납세증명서",
+     "group": "꼭 낼"
+    }
+   ],
    "benefit": "지스타 2026 콘솔게임 공동관 개별 부스·시연공간·장비 제공 및 온/오프라인 홍보",
    "ex": {
     "종류": {
@@ -1228,7 +2039,59 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "15분 이상 플레이 가능한 시연 빌드를 보유한 콘솔게임 개발사 대상",
+    "ev": [
+     {
+      "text": "2026년 일반형 게임콘텐츠 제작지원(콘솔 분야) 과제 및 국내 게임기업이 출시 또는 제작중인 콘솔게임 중 시연(15분 이상 플레이)이 가능한 빌드를 보유한 게임 개발사",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108002&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "사업자": {
+     "text": "사업자등록증 제출 필요",
+     "ev": [
+      {
+       "text": "사업자등록증 PDF 파일로 제출",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108002&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "국내 게임기업의 출시 또는 제작중인 콘솔게임 대상",
+     "ev": [
+      {
+       "text": "국내 게임기업이 출시 또는 제작중인 콘솔게임 중 시연(15분 이상 플레이)이 가능한 빌드를 보유한 게임 개발사",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108002&menuNo=204104"
+      }
+     ]
+    },
+    "소속": {
+     "text": "2026년 일반형게임콘텐츠 제작지원(콘솔 분야) 과제 중 7개사 내외 모집",
+     "ev": [
+      {
+       "text": "2026년 일반형게임콘텐츠 제작지원(콘솔 분야) 과제 중 7개사 내외",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108002&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "15분 이상 시연 빌드 보유 게임 개발사 대상",
+     "ev": [
+      {
+       "text": "시연(15분 이상 플레이)이 가능한 빌드를 보유한 게임 개발사",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108002&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g13",
@@ -1239,8 +2102,60 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034006&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "한국콘텐츠진흥원 게임기반조성팀 · 031-759-2017 · kwh1855@kocca.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "외래 강사요원 등록신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "강의수행계획서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "개인정보 수집 이용 제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "최종 학력 증명서 사본",
+     "group": "선정 후"
+    },
+    {
+     "id": "a5",
+     "name": "자격증 사본",
+     "group": "해당되면",
+     "note": "자격증 소지자에 한함"
+    },
+    {
+     "id": "a6",
+     "name": "경력확인서",
+     "group": "선정 후"
+    },
+    {
+     "id": "a7",
+     "name": "강의확인서(강의 이력 증빙서류)",
+     "group": "선정 후"
+    },
+    {
+     "id": "a8",
+     "name": "직무 관련 경력 또는 재직증명서",
+     "group": "선정 후"
+    },
+    {
+     "id": "a9",
+     "name": "직무 분야 관련 연구, 논문 게재, 경험·경험 사항 등 증빙자료",
+     "group": "선정 후"
+    },
+    {
+     "id": "a10",
+     "name": "기타 신청서 작성 내용 확인 등을 위한 증빙자료",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "게임인재원 AI 외래 강사 Pool 등록 및 강의 기회(강의료 시간당 15만원)",
    "ex": {
     "종류": {
@@ -1338,7 +2253,69 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "게임 · AI 관련 자격요건 중 1개 이상 충족한 사람 대상",
+    "ev": [
+     {
+      "text": "* 상기 등록 자격요건 중 1개 이상을 충족하는 경우 지원 가능함",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034006&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "게임인재원 AI 외래 강사 Pool 모집",
+     "ev": [
+      {
+       "text": "2026년 게임인재원 AI 외래 강사 Pool 2차 모집",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034006&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "학사학위 후 6년 이상 게임개발 · 교육경력 보유자",
+     "ev": [
+      {
+       "text": "학사학위 취득 후 6년 이상의 게임개발 경력 또는 게임 관련 교육경력을 가진 자",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034006&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "AI기반 게임 기획 · 아트 · 프로그래밍 분야",
+     "ev": [
+      {
+       "text": "AI기반 실무 게임 기획, 아트, 프로그래밍 및 기존 커리큘럼 외 새롭게 제안 가능",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034006&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "학사학위 후 6년 이상 게임개발 · 교육경력 보유자",
+     "ev": [
+      {
+       "text": "학사학위 취득 후 6년 이상의 게임개발 경력 또는 게임 관련 교육경력을 가진 자",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034006&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "한국콘텐츠진흥원 판교분원에서 강의",
+     "ev": [
+      {
+       "text": "강의지역 : 한국콘텐츠진흥원 판교분원(경기도 성남시 수정구 소재)",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034006&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g14",
@@ -1349,8 +2326,49 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089010&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "스웨덴비즈니스센터 · klara.k@kocca.kr · ksm.se@kocca.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "WelCon 참가신청",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "추가신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "직접참여인력 및 이해관계자 리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "개인정보 수집/이용/제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "국세 및 지방세 납세증명서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "일일 상담실적지",
+     "group": "선정 후"
+    },
+    {
+     "id": "a8",
+     "name": "비즈니스 성과 공문",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "스웨덴 게임 컨퍼런스 전시·상담 공간, 비즈매칭, 네트워킹, 항공권(기업별 1인) 지원",
    "ex": {
     "종류": {
@@ -1453,7 +2471,74 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "창업 5년 미만 국내 인디 게임 개발사 대상",
+    "ev": [
+     {
+      "text": "국산 콘텐츠 사업권을 보유하고, 해외 비즈니스를 희망하는 국내 인디 게임 개발사",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089010&menuNo=204104"
+     },
+     {
+      "text": "창업 5년 미만인 기업",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089010&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "전시 및 상담 공간 지원",
+     "ev": [
+      {
+       "text": "전시 및 상담 공간(시연 테이블 등)",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089010&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "창업 5년 미만 기업 대상",
+     "ev": [
+      {
+       "text": "창업 5년 미만인 기업",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089010&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "국산 콘텐츠 사업권 보유 인디 게임 개발사 대상",
+     "ev": [
+      {
+       "text": "국산 콘텐츠 사업권을 보유하고, 해외 비즈니스를 희망하는 국내 인디 게임 개발사",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089010&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "북유럽 진출 의지가 명확한 인디 게임 개발기업 대상",
+     "ev": [
+      {
+       "text": "북유럽 진출에 대한 참여 목적 및 의지가 명확한 국내 인디 게임 개발기업",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089010&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "체재비 · 배송비 등 추가 경비 참가사 부담",
+     "ev": [
+      {
+       "text": "기타 체재비, 배송비, 참가사 사정으로 인한 추가 경비 등은 참가사가 부담하며",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089010&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g15",
@@ -1464,8 +2549,49 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109003&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "게임유통팀 · 061-900-6514 / 061-900-6080",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "사업신청서(2종)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "사업 참가기준 체크리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "개인정보 수집·이용·제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "직접참여인력 및 이해관계자 리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "게임영상(신청과제 및 게임의 이해를 돕는 자료)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "게임실행파일",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "4대보험 완납증명서",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "해외 이용자 평가(FGT) 오프라인 1회·온라인 2회 지원 및 마켓 연계(항공·숙박·입장권)",
    "ex": {
     "종류": {
@@ -1590,7 +2716,94 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "해외 직접 출시를 희망하는 국내 게임개발사 대상, 플레이어블 빌드 보유 필수",
+    "ev": [
+     {
+      "text": "해외 직접 출시를 희망하는 국내 게임개발사",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109003&menuNo=204104"
+     },
+     {
+      "text": "FGT 수행 가능한 플레이어블 빌드(버티컬 슬라이스* 수준 이상) 보유 필수",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109003&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "권역별 해외 이용자 평가(FGT) 총 3회 지원",
+     "ev": [
+      {
+       "text": "권역별 해외 이용자 평가(FGT, Focus Group Test) 총 3회",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109003&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "국세·지방세·4대 보험 체납 게임사 제외",
+     "ev": [
+      {
+       "text": "국세, 지방세, 4대 보험(국민연금, 건강보험, 고용보험, 산재보험) 중 어느 하나라도 체납한 게임사",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109003&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "해외 직접 출시 희망 국내 게임개발사 대상",
+     "ev": [
+      {
+       "text": "해외 직접 출시를 희망하는 국내 게임개발사",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109003&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "개발사 직접 단독 신청, 컨소시엄 불가",
+     "ev": [
+      {
+       "text": "게임 개발 주체(개발사)가 직접 단독 신청  ※ 컨소시엄 불가",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109003&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "게임사 담당자 2인 이상 오프라인 FGT 현장 참여 필수",
+     "ev": [
+      {
+       "text": "현장참여: 게임사 담당자 2인 이상 오프라인 FGT 현장 참여 필수",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109003&menuNo=204104"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "플레이어블 빌드(버티컬 슬라이스 이상) 보유 필수",
+     "ev": [
+      {
+       "text": "FGT 수행 가능한 플레이어블 빌드(버티컬 슬라이스* 수준 이상) 보유 필수",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109003&menuNo=204104"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "결과리포트 수령 후 4주 이내 피드백 반영 결과 제출",
+     "ev": [
+      {
+       "text": "FGT 결과리포트 수령 후 4주 이내 피드백 항목별 반영 및 미반영 사유 기재 후 제출",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109003&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g17",
@@ -1602,7 +2815,49 @@
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034004&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
    "contact": null,
-   "documents": null,
+   "documents": [
+    {
+     "id": "a1",
+     "name": "글로벌게임허브센터 입주신청서<“별표 제1호” 참조>",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "사업계획서(입주신청서 내용을 포함한 발표자료)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "사업자등록증(사본) 및 법인등기부등본(원본)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "최근 3개년 재무제표증명원(신설 업체는 부가세 신고·납부 실적으로 대체 가능)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "국세 납부증명서(세무서 발행), 지방세 납세증명서(동사무소 발행)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "4대보험 사업장 가입자 명부",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "입주사 선정에 필요한 기타 서류",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "가산점 증빙서류",
+     "group": "해당되면",
+     "note": "해당시"
+    }
+   ],
    "benefit": "글로벌게임허브센터 입주공간(임대료 80%, 관리비 50% 지원) 및 SW·컨설팅·QA·IR 등 지원",
    "ex": {
     "종류": {
@@ -1725,7 +2980,99 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "국내 중소 게임 법인 기업 대상",
+    "ev": [
+     {
+      "text": "국내 중소 게임 법인 기업",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034004&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "임대료 80%, 관리비 50% 지원",
+     "ev": [
+      {
+       "text": "입주사: 임대료 80%, 관리비 50% 지원 (임대료 및 관리비 분기별 선납)",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034004&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "국내 중소 게임 법인 기업",
+     "ev": [
+      {
+       "text": "국내 중소 게임 법인 기업",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034004&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임 개발 · 게임 관련 기술 보유 기업",
+     "ev": [
+      {
+       "text": "게임개발업체, 게임개발 관련 기술 보유업체 등 게임 관련 업체에 해당하는 기업",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034004&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "국내 중소 게임 법인 기업",
+     "ev": [
+      {
+       "text": "국내 중소 게임 법인 기업",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034004&menuNo=204104"
+      }
+     ]
+    },
+    "지역": {
+     "text": "입주계약 후 30일 이내 본사 주소지 이전",
+     "ev": [
+      {
+       "text": "입주계약 체결 후, 30일 이내 입주 및 사업자등록증 상 본사 사무실 주소지를 글로벌게임허브센터로 이전",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034004&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "입주계약 후 30일 이내 입주 및 본사 이전",
+     "ev": [
+      {
+       "text": "입주계약 체결 후, 30일 이내 입주 및 사업자등록증 상 본사 사무실 주소지를 글로벌게임허브센터로 이전",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034004&menuNo=204104"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "3평당 최소 상주 근무 인력 1인 준수",
+     "ev": [
+      {
+       "text": "3평(9.9174㎡)당 최소 상주 근무 인력 1인 입주 시 준수 필수",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034004&menuNo=204104"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "입주 계약 시 보증금 납부 필수",
+     "ev": [
+      {
+       "text": "입주사는 입주 계약 시 보증금 납부 필수",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034004&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g18",
@@ -1736,8 +3083,60 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034003&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "한국콘텐츠진흥원 게임기반조성팀 · 031-759-2017 · kwh1855@kocca.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "외래 강사요원 등록신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "강의수행계획서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "개인정보 수집 이용 제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "최종 학력 증명서 사본",
+     "group": "선정 후"
+    },
+    {
+     "id": "a5",
+     "name": "자격증 사본",
+     "group": "해당되면",
+     "note": "자격증 소지자에 한함"
+    },
+    {
+     "id": "a6",
+     "name": "경력확인서",
+     "group": "선정 후"
+    },
+    {
+     "id": "a7",
+     "name": "강의확인서(강의 이력 증빙서류)",
+     "group": "선정 후"
+    },
+    {
+     "id": "a8",
+     "name": "직무 관련 경력 또는 재직증명서",
+     "group": "선정 후"
+    },
+    {
+     "id": "a9",
+     "name": "직무 분야 관련 연구, 논문 게재, 경험·경험 사항 등 증빙자료",
+     "group": "선정 후"
+    },
+    {
+     "id": "a10",
+     "name": "기타 신청서 작성 내용 확인 등을 위한 증빙자료",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "게임인재원 AI 외래 강사 Pool 등록 및 강의 기회 시 강의료(1시간 15만원)·멘토링(10만원) 수당",
    "ex": {
     "종류": {
@@ -1825,7 +3224,69 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "학사학위 취득 후 6년 이상 게임개발 또는 게임 교육경력 보유자 대상",
+    "ev": [
+     {
+      "text": "학사학위 취득 후 6년 이상의 게임개발 경력 또는 게임 관련 교육경력을 가진 자",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034003&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "강의 1시간 기준 강의료 15만원, 멘토링 10만원",
+     "ev": [
+      {
+       "text": "강의수당 : 現 강의 1시간 기준 : 강의료 15만원, 멘토링 10만원",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034003&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "학사학위 취득 후 6년 이상 경력자 대상",
+     "ev": [
+      {
+       "text": "학사학위 취득 후 6년 이상의 게임개발 경력 또는 게임 관련 교육경력을 가진 자",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034003&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "AI기반 게임 기획 · 아트 · 프로그래밍 분야",
+     "ev": [
+      {
+       "text": "AI기반 실무 게임 기획, 아트, 프로그래밍 및 기존 커리큘럼 외 새롭게 제안 가능",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034003&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "학사학위 취득 후 6년 이상 게임개발 · 교육경력 필요",
+     "ev": [
+      {
+       "text": "학사학위 취득 후 6년 이상의 게임개발 경력 또는 게임 관련 교육경력을 가진 자",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034003&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "한국콘텐츠진흥원 판교분원에서 강의",
+     "ev": [
+      {
+       "text": "강의지역 : 한국콘텐츠진흥원 판교분원(경기도 성남시 수정구 소재)",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034003&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g19",
@@ -1836,8 +3297,39 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089003&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "미주유럽수출지원팀 스웨덴비즈니스센터 · sweden@kocca.kr / WelCon Help Desk · 1566-9984 · welcon@kocca.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "WelCon 참가신청",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "추가신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "직접참여인력 및 이해관계자 리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "개인정보 수집/이용/제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "국세 및 지방세 납세증명서",
+     "group": "꼭 낼"
+    }
+   ],
    "benefit": "Nordic Game 2026 전시·상담 공간, 비즈니스 패스, 비즈매칭, 통역, 항공권(기업별 1인) 지원",
    "ex": {
     "종류": {
@@ -1935,7 +3427,69 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "국산 콘텐츠 사업권 보유 · 해외 비즈니스를 원하는 국내 게임 개발사 대상",
+    "ev": [
+     {
+      "text": "모집대상: 국산 콘텐츠 사업권을 보유하고, 해외 비즈니스를 원하는 국내 게임 개발사",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089003&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "전시 및 상담 공간 등 현물 지원",
+     "ev": [
+      {
+       "text": "전시 및 상담 공간(시연 테이블, 모니터 등)",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089003&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "국산 콘텐츠 사업권 보유 국내 게임 개발사",
+     "ev": [
+      {
+       "text": "국산 콘텐츠 사업권을 보유하고, 해외 비즈니스를 원하는 국내 게임 개발사",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089003&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임 분야 개발사 대상",
+     "ev": [
+      {
+       "text": "국산 콘텐츠 사업권을 보유하고, 해외 비즈니스를 원하는 국내 게임 개발사",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089003&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "북유럽 진출 목적이 명확한 국내 게임 개발사",
+     "ev": [
+      {
+       "text": "북유럽 진출에 대한 참여 목적 및 의지가 명확한 국내 게임 개발사",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089003&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "체재비 · 배송비 등 추가 경비 참가사 부담",
+     "ev": [
+      {
+       "text": "기타 체재비, 배송비, 참가사 사정으로 인한 추가 경비 등은 참가사가 부담하며",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00089003&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g20",
@@ -1946,8 +3500,44 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109001&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "게임유통팀 · 061-900-6511",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "01_사업신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "02_사업 참가기준 체크리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "03_개인정보 수집·이용·제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "04_직접참여인력 및 이해관계자 리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "05_사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "06_게임영상(신청과제 및 게임의 이해를 돕는 자료)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "07_게임실행파일",
+     "group": "꼭 낼"
+    }
+   ],
    "benefit": "게임더하기 서비스 플랫폼 포인트 5천만 포인트(우수 프로젝트 추가 최대 1억 포인트) 및 해외 직접진출 컨설팅·교육 지원",
    "ex": {
     "종류": {
@@ -2056,7 +3646,79 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "국내 중소게임사가 개발해 해외 직접진출을 희망하는 게임 프로젝트 대상",
+    "ev": [
+     {
+      "text": "국내 중소게임사에서 개발되어 해외 직접진출을 희망하는 게임 프로젝트",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109001&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "게임별 기본제공 5천만 포인트",
+     "ev": [
+      {
+       "text": "기본제공 포인트: 5천만 포인트",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109001&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "국내 중소게임사가 개발한 게임 프로젝트",
+     "ev": [
+      {
+       "text": "국내 중소게임사에서 개발되어 해외 직접진출을 희망하는 게임 프로젝트",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109001&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "해외 직접진출 희망 게임 프로젝트",
+     "ev": [
+      {
+       "text": "국내 중소게임사에서 개발되어 해외 직접진출을 희망하는 게임 프로젝트",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109001&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "개발사가 직접 개발해 자사명 등으로 런칭 가능한 게임",
+     "ev": [
+      {
+       "text": "게임 개발 주체(개발사)가 직접 개발하여 개발사명 혹은 임원명으로 런칭 가능한 게임",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109001&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "자부담금 현금 2.5백만원 우선 집행",
+     "ev": [
+      {
+       "text": "자부담금인 현금 2.5백만원 우선 집행 조건",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109001&menuNo=204104"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "초기진입형은 2026.08.31.까지 정식 출시 필수",
+     "ev": [
+      {
+       "text": "[초기진입형] 2026.08.31.까지 정식 출시 필수",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00109001&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g21",
@@ -2067,8 +3729,62 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108001&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "게임전략팀 · 061-900-6323 · jungsuk@kocca.kr · 061-900-6358 · jjey0416@kocca.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "참가신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "참가신청개요 및 사업참여현황",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "개인정보 수집·이용·제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "직접참여인력 및 이해관계자 리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "법인등기부등본",
+     "group": "해당되면",
+     "note": "법인사업자"
+    },
+    {
+     "id": "a6",
+     "name": "사업자등록증",
+     "group": "해당되면",
+     "note": "개인사업자"
+    },
+    {
+     "id": "a7",
+     "name": "사업자등록사실여부",
+     "group": "해당되면"
+    },
+    {
+     "id": "a8",
+     "name": "총사업자등록내역",
+     "group": "해당되면"
+    },
+    {
+     "id": "a9",
+     "name": "참고영상(신청과제 및 게임의 이해를 돕는 자료)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a10",
+     "name": "기획안(자유양식)",
+     "group": "해당되면",
+     "note": "선택"
+    }
+   ],
    "benefit": "개발 단계별 경쟁오디션을 통한 개발장려금(최대 단계별 1천만~5천만원), 스케일업 프로그램, 선도기업 파트너십, 쇼케이스",
    "ex": {
     "종류": {
@@ -2173,6 +3889,73 @@
     "이유": "",
     "분류": "없음",
     "ev": []
+   },
+   "summary": {
+    "text": "창업 7년 미만 법인 · 개인사업자 또는 예비창업자 대상",
+    "ev": [
+     {
+      "text": "(개인) : 창의적인 아이디어(기획)를 보유한 창업 7년 미만의 개인사업자 또는 예비창업",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108001&menuNo=204104"
+     },
+     {
+      "text": "(기업) : 창의적인 아이디어(기획)를 보유한 창업 7년 미만의 법인사업자",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108001&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "개발장려금 · 스케일업 · 파트너십 지원",
+     "ev": [
+      {
+       "text": "(지원내용) 개발장려금, 스케일업 프로그램, 선도기업 파트너십 등",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108001&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "창업 7년 미만 개인사업자 또는 예비창업 대상",
+     "ev": [
+      {
+       "text": "(개인) : 창의적인 아이디어(기획)를 보유한 창업 7년 미만의 개인사업자 또는 예비창업",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108001&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "인디게임 프로젝트 개발 분야",
+     "ev": [
+      {
+       "text": "인디게임 프로젝트 개발 장려금",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108001&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "사업자 없는 예비창업자 신청 가능",
+     "ev": [
+      {
+       "text": "공고 마감일 기준(’26.3.23.) 사업자가 없는 예비창업자 신청 가능",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108001&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "확약 위반 시 선정취소 및 장려금 반납",
+     "ev": [
+      {
+       "text": "확약사항 위반 시(다음 개발단계 개발 진행 실패 시) 선정취소 및 장려금 반납",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00108001&menuNo=204104"
+      }
+     ]
+    }
    }
   },
   {
@@ -2348,7 +4131,109 @@
     ],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "condSummary": {
+    "종류": {
+     "text": "입주사 임대료 80%, 관리비 50% 지원",
+     "ev": [
+      {
+       "text": "입주사: 임대료 80%, 관리비 50% 지원",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034002&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "미창업자는 입주 후 1년 이내 사업자등록 가능해야 함",
+     "ev": [
+      {
+       "text": "공고일 현재 창업(사업자등록 또는 법인설립 등기)을 하지 않은 자로 입주 후 1년 이내 사업자등록 가능자",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034002&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임개발 · 게임 관련 기술 보유 기업 대상",
+     "ev": [
+      {
+       "text": "게임개발업체, 게임개발 관련 기술 보유업체 등 게임 관련 업체에 해당하는 기업",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034002&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "예비창업자 또는 예비창업팀 신청 가능",
+     "ev": [
+      {
+       "text": "예비창업자(1인) 또는 예비창업팀(6인 이하)",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034002&menuNo=204104"
+      }
+     ]
+    },
+    "인원": {
+     "text": "예비창업자 1인 또는 6인 이하 팀",
+     "ev": [
+      {
+       "text": "예비창업자(1인) 또는 예비창업팀(6인 이하)",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034002&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "입주 후 1년 이내 사업자등록 필수",
+     "ev": [
+      {
+       "text": "입주 후 1년 이내 사업자등록 필수",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034002&menuNo=204104"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "근무 인력 입주기간 내 60% 이상 출석 의무",
+     "ev": [
+      {
+       "text": "신청서 내 근무 인력은 입주기간 내 60% 이상 의무 출석",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034002&menuNo=204104"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "약 2평당 최소 1인 상주 근무 필수",
+     "ev": [
+      {
+       "text": "약 2평당 최소 상주 근무인력은 1인이며, 입주 시 준수 필수",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034002&menuNo=204104"
+      }
+     ]
+    },
+    "의무3": {
+     "text": "계약 후 30일 이내 입주 및 본사 주소 이전",
+     "ev": [
+      {
+       "text": "입주계약 체결 후, 30일 이내 입주 및 사업자등록증 상 본사 사무실 주소지를 글로벌게임허브센터로 이전",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034002&menuNo=204104"
+      }
+     ]
+    },
+    "의무4": {
+     "text": "입주 계약 시 보증금 납부 필수",
+     "ev": [
+      {
+       "text": "입주사는 입주 계약 시 보증금 납부 필수",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034002&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g23",
@@ -2359,8 +4244,53 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034001&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "KOCCA 게임인재원 사무국 · 031-757-1500 · gameinstitute@kocca.kr / KOCCA 게임기반조성팀 · 031-759-2024 · diet@kocca.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "01_지원서_신청자명",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "02_개인포트폴리오_신청자명",
+     "group": "조건 확인",
+     "note": "기획, 아트 필수"
+    },
+    {
+     "id": "a3",
+     "name": "03_과제_신청자명_ㅇㅇ학과",
+     "group": "조건 확인",
+     "note": "기획 필수 과제"
+    },
+    {
+     "id": "a4",
+     "name": "04_경력증명서_신청자명",
+     "group": "해당되면",
+     "note": "해당시 필수 제출"
+    },
+    {
+     "id": "a5",
+     "name": "05_수상-자격증명서_신청자명",
+     "group": "해당되면",
+     "note": "해당시 필수 제출"
+    },
+    {
+     "id": "a6",
+     "name": "06_신분증사본_신청자명",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "07_최종학력증명서_신청자명",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "08_개인정보활용동의서_신청자명",
+     "group": "꼭 낼"
+    }
+   ],
    "benefit": "9개월 게임개발 실무 교육(강의·멘토링·장비·인프라 지원, 게임쇼 견학·전시지원)",
    "ex": {
     "종류": {
@@ -2466,6 +4396,78 @@
     "이유": "",
     "분류": "없음",
     "ev": []
+   },
+   "summary": {
+    "text": "2008.03.31 이전 출생자 대상",
+    "ev": [
+     {
+      "text": "모집 대상 : 2008.03.31 이전 출생자",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034001&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "실무형 협업 게임개발 전문가 양성 교육",
+     "ev": [
+      {
+       "text": "교육 목적 : 게임 업계에서 요구하는 실무형 협업 게임개발 전문가 양성",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034001&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "2008.03.31 이전 출생자 대상",
+     "ev": [
+      {
+       "text": "모집 대상 : 2008.03.31 이전 출생자",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034001&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임개발 인재 양성 분야",
+     "ev": [
+      {
+       "text": "우수 게임개발 인재를 양성하기 위해",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034001&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "2008.03.31 이전 출생자 대상",
+     "ev": [
+      {
+       "text": "모집 대상 : 2008.03.31 이전 출생자",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034001&menuNo=204104"
+      }
+     ]
+    },
+    "연령": {
+     "text": "2008.03.31 이전 출생자",
+     "ev": [
+      {
+       "text": "모집 대상 : 2008.03.31 이전 출생자",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034001&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "주 5일 월~금 10:00~17:00 교육 참여",
+     "ev": [
+      {
+       "text": "주 5일 과정 (시간: 매주 월~금 10:00~17:00, 자율실습 17:00~22:00, 공휴일 미개방)",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034001&menuNo=204104"
+      }
+     ]
+    }
    }
   },
   {
@@ -2477,8 +4479,88 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206",
-   "contact": null,
-   "documents": null,
+   "contact": "서울경제진흥원 게임팀 · 02-2124-2904 · yul49@sba.seoul.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "입주신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "사업계획서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "사업자등록증(공고일 기준 3개월 이내)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "국세·지방세 납입증명서(공고일 기준 3개월 이내)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "최근 3년간 결산재무제표",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "법인등기부등본",
+     "group": "해당되면",
+     "note": "법인사업자"
+    },
+    {
+     "id": "a7",
+     "name": "대표자 주민등록등본",
+     "group": "해당되면"
+    },
+    {
+     "id": "a8",
+     "name": "개인정보 수집 및 이용 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a9",
+     "name": "사업안내 및 홍보 활용 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a10",
+     "name": "벤처, 이노비즈, 외국인투자기업등록증명서, 유망중소기업확인서 등",
+     "group": "해당되면",
+     "note": "선택"
+    },
+    {
+     "id": "a11",
+     "name": "특허/실용신안/의장등록증, 정부과제선정근거자료 등 관련자료",
+     "group": "해당되면",
+     "note": "선택"
+    },
+    {
+     "id": "a12",
+     "name": "기타 사업계획 및 별도의 구체적 증빙이 가능한 제반자료 등",
+     "group": "해당되면",
+     "note": "선택"
+    },
+    {
+     "id": "a13",
+     "name": "가점사항 증빙서류 사본",
+     "group": "해당되면"
+    },
+    {
+     "id": "a14",
+     "name": "여성기업 확인서, 게임 수상 증빙 자료",
+     "group": "해당되면"
+    },
+    {
+     "id": "a15",
+     "name": "발표평가자료",
+     "group": "조건 확인"
+    }
+   ],
    "benefit": "서울게임콘텐츠센터 게임스튜디오 입주공간 임대보증금·월 임대료 전액 지원, 모바일 테스트기기·소프트웨어 지원, SBA 게임 지원사업 연계",
    "ex": {
     "종류": {
@@ -2639,7 +4721,129 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "서울 소재 혹은 서울 이전 희망 게임·e스포츠 기업/팀/1인 개발자 대상",
+    "ev": [
+     {
+      "text": "모집대상 : 서울 소재 혹은 서울 이전을 희망하는 게임·e스포츠 기업/팀/1인 개발자 등",
+      "source": "첨부",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "입주 공간 임대보증금 및 월 임대료 전액 지원",
+     "ev": [
+      {
+       "text": "입주 공간 임대보증금 및 ㎡당 2,013원 상당의 월 임대료 전액 지원",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "사업자 미등록 시 입주계약 후 30일 이내 등록 필요",
+     "ev": [
+      {
+       "text": "사업자 미등록인 경우 입주계약 체결 후 30일 이내 사업자등록 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임·e스포츠 기업/팀/1인 개발자 대상",
+     "ev": [
+      {
+       "text": "모집대상 : 서울 소재 혹은 서울 이전을 희망하는 게임·e스포츠 기업/팀/1인 개발자 등",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206"
+      }
+     ]
+    },
+    "소속": {
+     "text": "최근 3년(2024~2026)간 SBA 게임 지원사업 선정 기업 가점",
+     "ev": [
+      {
+       "text": "최근 3년(2024~2026)간 SBA에서 실시한 게임 지원사업 선정 기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206"
+      }
+     ]
+    },
+    "신분": {
+     "text": "기업 · 팀 · 1인 개발자 신청 가능",
+     "ev": [
+      {
+       "text": "게임·e스포츠 기업/팀/1인 개발자 등",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206"
+      }
+     ]
+    },
+    "성별": {
+     "text": "여성이 소유·경영하는 기업 1점 가점",
+     "ev": [
+      {
+       "text": "여성이 소유하고 경영하는 기업(1점)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206"
+      }
+     ]
+    },
+    "지역": {
+     "text": "서울 소재 또는 서울 이전 희망 기업 대상",
+     "ev": [
+      {
+       "text": "서울 소재 혹은 서울 이전을 희망하는 게임·e스포츠 기업/팀/1인 개발자 등",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "계약 체결 후 30일 이내 입주 및 사업자 주소 이전 필요",
+     "ev": [
+      {
+       "text": "계약 체결 후 30일 이내 입주 및 사업자등록증 내 주소 이전 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "사업자 미등록 시 입주계약 후 30일 이내 등록 필요",
+     "ev": [
+      {
+       "text": "사업자 미등록인 경우 입주계약 체결 후 30일 이내 사업자등록 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "계약 후 10일 이내 고정관리비 12개월 치 선납 필요",
+     "ev": [
+      {
+       "text": "관리보증금 : 입주계약 체결 후 10일 이내 고정관리비(월) 12개월 치 1회 선납, 퇴거 시 반환",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206"
+      }
+     ]
+    },
+    "의무3": {
+     "text": "입주계약 후 30일 이내 입주 및 주소지 변경 필요",
+     "ev": [
+      {
+       "text": "선정기업은 입주계약 체결 후 30일 이내에 입주 및 주소지 변경 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179206"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g26",
@@ -2650,8 +4854,81 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178322",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178322",
-   "contact": null,
-   "documents": null,
+   "contact": "문화콘텐츠사업팀 · 063-282-3776 · leehb4710@jcon.or.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "사업신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "운영계획서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "산출내역서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "참여인력 이력사항",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "인턴 채용계획",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "지원업체 참여제한 체크리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "중복지원 금지 확약서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "개인정보 수집·이용·제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a9",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a10",
+     "name": "4대보험 사업장가입자명부",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a11",
+     "name": "인턴 거주 증빙자료",
+     "group": "해당되면",
+     "note": "공고일 이후 채용된 신규인력의 경우 제출"
+    },
+    {
+     "id": "a12",
+     "name": "법인등기부등본",
+     "group": "해당되면",
+     "note": "법인만 해당"
+    },
+    {
+     "id": "a13",
+     "name": "국세 및 지방세 완납증명원",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a14",
+     "name": "표준재무제표",
+     "group": "꼭 낼"
+    }
+   ],
    "benefit": "신규 인턴 인건비 지원(인턴 1인당 최대 4개월, 총 800만원, 기업당 최대 2명)",
    "ex": {
     "종류": {
@@ -2789,7 +5066,99 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "공고일 기준 전북특별자치도 본사 소재 게임 기업 대상",
+    "ev": [
+     {
+      "text": "공고일 기준 전북특별자치도 본사 소재 게임 기업",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178322"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "선정기업 인턴 인건비 보조",
+     "ev": [
+      {
+       "text": "지원사업 선정기업 인턴 인건비 보조",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178322"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "공고일 기준 사업자등록된 개인 · 법인사업자",
+     "ev": [
+      {
+       "text": "공고일 기준 사업자등록이 되어있는 개인사업자 또는 법인사업자",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178322"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임 기업 대상",
+     "ev": [
+      {
+       "text": "공고일 기준 전북특별자치도 본사 소재 게임 기업",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178322"
+      }
+     ]
+    },
+    "신분": {
+     "text": "게임관련 개인사업자 또는 법인사업자",
+     "ev": [
+      {
+       "text": "전북특별자치도 도내 기업으로 게임관련 개인사업자 또는 법인사업자",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178322"
+      }
+     ]
+    },
+    "지역": {
+     "text": "전북특별자치도 본사 소재 기업",
+     "ev": [
+      {
+       "text": "공고일 기준 전북특별자치도 본사 소재 게임 기업",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178322"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "총 사업비 10% 이상 현금 자기부담금 필수",
+     "ev": [
+      {
+       "text": "총 사업비의 10% 이상 자기부담금(현금) 매칭 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178322"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "근로기준법 준수 및 4대보험 가입 필수",
+     "ev": [
+      {
+       "text": "근로기준법 준수 및 4대보험(연금, 건강, 고용, 산재) 가입 필수",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178322"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "사업기간 내 전북 본사 사업자등록 유지",
+     "ev": [
+      {
+       "text": "선정기업은 사업기간 내 전북특별자치도 본사 사업자등록 유지",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178322"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g27",
@@ -2800,8 +5169,42 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178288",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178288",
-   "contact": null,
-   "documents": null,
+   "contact": "문화콘텐츠사업팀 · 063-282-3776 · leehb4710@jcon.or.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "교육 신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "신청서 및 개인정보동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "학생증 사본",
+     "group": "해당되면",
+     "note": "전북 지역 대학생"
+    },
+    {
+     "id": "a4",
+     "name": "재직증명서 사본",
+     "group": "해당되면",
+     "note": "전북 지역 재직자"
+    },
+    {
+     "id": "a5",
+     "name": "주민등록등본 혹은 신분증 사본",
+     "group": "해당되면",
+     "note": "전북 지역 거주자"
+    },
+    {
+     "id": "a6",
+     "name": "참여자격 확인 및 서약서",
+     "group": "조건 확인"
+    }
+   ],
    "benefit": "유니티 게임 개발·상용화 실무 교육 60시간 무료, 수료증 발급, 우수 수료생 후속 프로그램 연계",
    "ex": {
     "종류": {
@@ -2912,7 +5315,79 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "게임 개발 기초역량 있는 도내 대학생·취업준비생·예비창업자·일반인 대상",
+    "ev": [
+     {
+      "text": "게임 개발 기초역량을 보유하고 실무 프로젝트 참여가 가능한 도내 대학생, 취업준비생, 예비창업자, 일반인 등",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178288"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "유니티 엔진 게임 개발·상용화 실무 교육",
+     "ev": [
+      {
+       "text": "유니티 엔진을 활용한 게임 개발 및 상용화 실무 교육",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178288"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "대학생·취업준비생·예비창업자·일반인 대상",
+     "ev": [
+      {
+       "text": "도내 대학생, 취업준비생, 예비창업자, 일반인 등",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178288"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임 개발 기초역량·실무 프로젝트 참여 가능자",
+     "ev": [
+      {
+       "text": "게임 개발 기초역량을 보유하고 실무 프로젝트 참여가 가능한",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178288"
+      }
+     ]
+    },
+    "신분": {
+     "text": "대학생·취업준비생·예비창업자·일반인 대상",
+     "ev": [
+      {
+       "text": "도내 대학생, 취업준비생, 예비창업자, 일반인 등",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178288"
+      }
+     ]
+    },
+    "지역": {
+     "text": "도내 대학생·취업준비생 등 도내 대상",
+     "ev": [
+      {
+       "text": "도내 대학생, 취업준비생, 예비창업자, 일반인 등",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178288"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "무단 불참·불성실 참여 시 신청 제한 가능",
+     "ev": [
+      {
+       "text": "교육 신청 후 무단 불참하거나 교육 참여가 불성실한 경우,",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178288"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g29",
@@ -2923,7 +5398,7 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177836",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177836",
-   "contact": null,
+   "contact": "게임·웹툰육성팀 · 053-655-5632 · heiskm@dip.or.kr",
    "documents": null,
    "benefit": "신규 PC·콘솔 게임 기획 고도화 지원금 최대 1,500만원 및 기획 컨설팅(3회 이상), 우수과제 2개사 2차년도 제작비 최대 2억원",
    "ex": {
@@ -3078,7 +5553,109 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "사업자등록상 소재지가 대구인 게임제작 또는 배급업 등록기업 대상",
+    "ev": [
+     {
+      "text": "공고일 기준 사업자등록증 상 본사 소재지가 대구인 게임 제작 또는 배급업 등록 기업",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177836"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "최대 15백만원 × 3개사 지원",
+     "ev": [
+      {
+       "text": "▪ 최대 15백만원 × 3개사",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177836"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "공고 마감일 기준 사업자등록 필요",
+     "ev": [
+      {
+       "text": "공고 마감일 기준 사업자등록상 소재지가 대구인",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177836"
+      }
+     ]
+    },
+    "분야": {
+     "text": "PC·콘솔 게임을 만들려는 게임기업",
+     "ev": [
+      {
+       "text": "▪ 참신한 게임 아이디어로 PC·콘솔 게임을 만들고자 하는 게임기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177836"
+      }
+     ]
+    },
+    "신분": {
+     "text": "게임제작 또는 배급업 등록기업",
+     "ev": [
+      {
+       "text": "게임제작 또는 배급업 등록기업",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177836"
+      }
+     ]
+    },
+    "지역": {
+     "text": "사업자등록상 소재지가 대구인 기업",
+     "ev": [
+      {
+       "text": "공고 마감일 기준 사업자등록상 소재지가 대구인",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177836"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "협약 종료 후 2년 이상 대구 사업장 유지 확약",
+     "ev": [
+      {
+       "text": "※ 협약 종료 후 2년 이상 대구 지역 사업장 유지 확약 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177836"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "게임 기획 고도화 컨설팅 3회 이상 필수 참석",
+     "ev": [
+      {
+       "text": "▪ 게임 기획 고도화 컨설팅 지원(3회 이상 필수 참석)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177836"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "지원금 교부 신청 시 이행보증보험증권 제출",
+     "ev": [
+      {
+       "text": "- 지원금 교부 신청 시 이행보증보험증권 제출 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177836"
+      }
+     ]
+    },
+    "의무3": {
+     "text": "결과평가 전 정식 출시 및 상용화 완료 필수",
+     "ev": [
+      {
+       "text": "결과평가 전까지 정식 출시 및 상용화 서비스 완료 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177836"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g30",
@@ -3089,8 +5666,39 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177708",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177708",
-   "contact": null,
-   "documents": null,
+   "contact": "서울경제진흥원 게임팀 · 02-2124-2907 · kjh726@sba.seoul.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "참여 신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "개인정보 수집 및 이용 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "참여 팀원 소속 증빙서류",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "재직증명서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "기업 포트폴리오",
+     "group": "꼭 낼"
+    }
+   ],
    "benefit": "3일간 몰입형 개발 환경(휴게·식사·세면) 제공, AI 활용 게임 개발 전문가 세션, 희망 팀 VC·퍼블리셔 매칭 기회",
    "ex": {
     "종류": {
@@ -3220,7 +5828,89 @@
     ],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "게임 개발 역량을 갖춘 5인 이하의 팀 대상",
+    "ev": [
+     {
+      "text": "게임 개발 역량을 갖춘 5인 이하의 팀",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177708"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "몰입형 집중 개발 환경의 챌린지 행사",
+     "ev": [
+      {
+       "text": "몰입형 집중 개발 환경을 제공하기 위해 「2026 서울 인디게임 개발 챌린지」를 개최합니다",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177708"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "사업자등록증 제출 필요",
+     "ev": [
+      {
+       "text": "② 사업자등록증",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177708"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임 개발 역량을 갖춘 팀 대상",
+     "ev": [
+      {
+       "text": "게임 개발 역량을 갖춘 5인 이하의 팀",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177708"
+      }
+     ]
+    },
+    "신분": {
+     "text": "참여 팀원 재직증명서 제출 필요",
+     "ev": [
+      {
+       "text": "재직증명서(기업 자체 양식, 대표자 인감 날인본)",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177708"
+      }
+     ]
+    },
+    "지역": {
+     "text": "전국 대상",
+     "ev": [
+      {
+       "text": "지원 지역: 전국",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177708"
+      }
+     ]
+    },
+    "인원": {
+     "text": "5인 이하의 팀 대상",
+     "ev": [
+      {
+       "text": "게임 개발 역량을 갖춘 5인 이하의 팀",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177708"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "2026. 6. 26.~6. 28. 행사 참여",
+     "ev": [
+      {
+       "text": "2026. 6. 26.(금) 13:00 ~ 6. 28.(일) 18:00",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177708"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g31",
@@ -3231,8 +5921,91 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647",
-   "contact": null,
-   "documents": null,
+   "contact": "(재)전남정보문화산업진흥원 콘텐츠기반팀 · 061-339-6928 · kjh@jcia.or.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "[서식 00] 표지",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "[서식 01] 과제신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "[서식 02] 과제수행계획서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "[서식 03] 사업비 산출 내역서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "[서식 4] 위탁용역계획서",
+     "group": "해당되면",
+     "note": "위탁용역이 있는 경우만 작성"
+    },
+    {
+     "id": "a6",
+     "name": "참여제한 체크리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "개인정보 수집 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "사업자부담금 확약서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a9",
+     "name": "[서식 8] 과제 신청 서약서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a10",
+     "name": "예비창업자 주민등록 등본",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a11",
+     "name": "국세‧지방세 완납증명서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a12",
+     "name": "기타 증빙자료",
+     "group": "해당되면",
+     "note": "필요시"
+    },
+    {
+     "id": "a13",
+     "name": "사업자등록증",
+     "group": "선정 후"
+    },
+    {
+     "id": "a14",
+     "name": "게임 제작업 등록증",
+     "group": "선정 후"
+    },
+    {
+     "id": "a15",
+     "name": "확약서",
+     "group": "선정 후"
+    },
+    {
+     "id": "a16",
+     "name": "이행(지급)보증보험증권",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "게임 제작 지원금 최대 2천만원 내외(총 2개사)",
    "ex": {
     "종류": {
@@ -3377,7 +6150,124 @@
      }
     ]
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "전남 소재 본사 기업을 설립 예정인 예비창업자 대상 · 기업 신청 불가",
+    "ev": [
+     {
+      "text": "전남 소재 본사 기업을 설립 예정인 예비 창업자",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647"
+     },
+     {
+      "text": "기업 신청 불가",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "총 2개사, 최대 2천만원 내외 지원",
+     "ev": [
+      {
+       "text": "2개사 (JNGC 인디 게임 창업 최대 2천만원 내외 × 2개사)",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "협약체결일로부터 1개월 이내 전남 사업자등록 필요",
+     "ev": [
+      {
+       "text": "예비창업자의 경우 협약체결일로부터 1개월 이내 전남지역에 사업자등록 및 전남 소재 본사 기업으로 게임제작업 등록",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647"
+      }
+     ]
+    },
+    "분야": {
+     "text": "PC온라인 · 모바일 · 콘솔 등 게임 전 분야",
+     "ev": [
+      {
+       "text": "지원분야 : PC온라인, 모바일, 콘솔, 아케이드, 증강현실(AR) 등을 포함한 게임 전(全) 분야",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647"
+      }
+     ]
+    },
+    "신분": {
+     "text": "전남 본사 기업 설립 예정 예비창업자 대상",
+     "ev": [
+      {
+       "text": "전남 소재 본사 기업을 설립 예정인 예비 창업자",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647"
+      }
+     ]
+    },
+    "지역": {
+     "text": "전남 소재 본사 기업 설립 예정 필요",
+     "ev": [
+      {
+       "text": "전남 소재 본사 기업을 설립 예정인 예비 창업자",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647"
+      }
+     ]
+    },
+    "연령": {
+     "text": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
+     "ev": [
+      {
+       "text": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "협약체결일로부터 1개월 이내 전남 사업자등록",
+     "ev": [
+      {
+       "text": "협약체결일로부터 1개월 이내 전남지역에 사업자등록 및 전남 소재 본사",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "전남 소재 본사 기업 설립 필요",
+     "ev": [
+      {
+       "text": "전남 소재 본사 기업을 설립 예정인 예비 창업자",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "예비창업자부담금 현금 10% 초과 부담",
+     "ev": [
+      {
+       "text": "총 사업비(100%) : 지원금(90%미만) + 예비창업자부담금(현금 10% 초과) ※ 현물 불가",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647"
+      }
+     ]
+    },
+    "의무3": {
+     "text": "지식재산권 2건 이상 확보 필요",
+     "ev": [
+      {
+       "text": "지식재산권 확보 2건 이상",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177647"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g32",
@@ -3388,8 +6278,135 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177300",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177300",
-   "contact": null,
-   "documents": null,
+   "contact": "게임·웹툰육성팀 · 053-655-5632 · heiskm@dip.or.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "사업계획서(날인O) PDF 1부",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "사업계획서(날인X) HWP 1부",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "개인정보수집 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "신청/참여제한대상 여부확인서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "확약서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "중소기업 지원사업 통합관리 시스템 정보 활용 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "참여인력의 4대보험 가입증명원 및 원천징수영수증(부)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "(23년/24년/25년) 3개년 기업 재무제표",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a9",
+     "name": "법인등기부등본",
+     "group": "해당되면",
+     "note": "법인의 경우"
+    },
+    {
+     "id": "a10",
+     "name": "법인인감증명서 사본(개인사업자는 대표자 인감증명서)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a11",
+     "name": "사업자등록증 사본",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a12",
+     "name": "대표자 주민등록등본",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a13",
+     "name": "사용인감계",
+     "group": "해당되면",
+     "note": "사용인감계 사용 시"
+    },
+    {
+     "id": "a14",
+     "name": "국세 및 지방세, 4대보험 완납증명서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a15",
+     "name": "게임제작/배급업등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a16",
+     "name": "참여인력 인건비 증빙",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a17",
+     "name": "사업계획서 상 책정된 구매, 임차, 용역 등의 금액에 대한 견적서 및 사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a18",
+     "name": "게임 출시 성과 증빙(매출액, 다운로드 수, 플랫폼 출시, 계약 등 증빙)",
+     "group": "해당되면",
+     "note": "해당 시"
+    },
+    {
+     "id": "a19",
+     "name": "기타 증빙자료",
+     "group": "해당되면",
+     "note": "해당 시"
+    },
+    {
+     "id": "a20",
+     "name": "역외 기업 이전 확약서",
+     "group": "해당되면",
+     "note": "해당 시"
+    },
+    {
+     "id": "a21",
+     "name": "게임 시연 동영상 및 관련 영상 자료",
+     "group": "해당되면",
+     "note": "해당 시"
+    },
+    {
+     "id": "a22",
+     "name": "수정사업계획서",
+     "group": "선정 후"
+    },
+    {
+     "id": "a23",
+     "name": "국세/지방세 납부확인서",
+     "group": "선정 후"
+    },
+    {
+     "id": "a24",
+     "name": "인감증명서",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "도약 지원 최대 1,500만원(우수과제 2차년도 최대 2억원) 또는 확장(포팅) 지원 최대 3,000만원 및 컨설팅·기술교육",
    "ex": {
     "종류": {
@@ -3543,7 +6560,109 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "본사 소재지가 대구인 게임 제작·배급업 등록 기업 대상",
+    "ev": [
+     {
+      "text": "공고일 기준 사업자등록증 상 본사 소재지가 대구인 게임 제작·배급업 등록 기업",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177300"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "최대 15백만원, 5개사 지원",
+     "ev": [
+      {
+       "text": "최대 15백만원 × 5개사",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177300"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "게임제작/배급업 등록 사업자 필요",
+     "ev": [
+      {
+       "text": "공고 마감일 기준 사업자등록상 소재지가 대구인 게임제작/배급업 등록기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177300"
+      }
+     ]
+    },
+    "분야": {
+     "text": "PC·콘솔 게임을 만들려는 게임기업",
+     "ev": [
+      {
+       "text": "참신한 게임 아이디어로 PC·콘솔 게임을 만들고자 하는 게임기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177300"
+      }
+     ]
+    },
+    "신분": {
+     "text": "게임제작/배급업 등록기업 대상",
+     "ev": [
+      {
+       "text": "공고 마감일 기준 사업자등록상 소재지가 대구인 게임제작/배급업 등록기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177300"
+      }
+     ]
+    },
+    "지역": {
+     "text": "사업자등록상 소재지 대구 기업 대상",
+     "ev": [
+      {
+       "text": "공고 마감일 기준 사업자등록상 소재지가 대구인 게임제작/배급업 등록기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177300"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "협약일 기준 2개월 이내 대구 등록·이전 확약",
+     "ev": [
+      {
+       "text": "협약일 기준 2개월 이내 대구 사업자등록·이전 완료 확약 기업(본사)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177300"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "기획 고도화 컨설팅 3회 이상 필수 참석",
+     "ev": [
+      {
+       "text": "게임 기획 고도화 컨설팅 지원(3회 이상 필수 참석)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177300"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "포팅지원은 신규 고용 1명 이상 창출",
+     "ev": [
+      {
+       "text": "포팅지원           신규 고용 창출 1명 이상",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177300"
+      }
+     ]
+    },
+    "의무3": {
+     "text": "지원금 교부 신청 시 이행보증보험증권 제출",
+     "ev": [
+      {
+       "text": "지원금 교부 신청 시 이행보증보험증권 제출 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177300"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g33",
@@ -3554,8 +6673,126 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209",
-   "contact": null,
-   "documents": null,
+   "contact": "문화콘텐츠사업팀 · 063-228-2314 · muns@jcon.or.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "표지 및 과제신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "과제소개서 (제1호 서식)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "세부 사업계획서 (제2호 서식)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "사업비 산출내역서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "정부지원 수혜실적 및 개발 프로젝트 내역 (제4호 서식)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "지원사업 상용화 추진실적 (제5호 서식)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "참여인력 투입계획 (제6호 서식)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "퍼블리싱 증빙자료",
+     "group": "해당되면"
+    },
+    {
+     "id": "a9",
+     "name": "교육 수료증",
+     "group": "해당되면"
+    },
+    {
+     "id": "a10",
+     "name": "지원업체 참여제한 체크리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a11",
+     "name": "중복지원 여부 확인서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a12",
+     "name": "개인정보 수집‧이용‧제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a13",
+     "name": "중소기업 지원사업 통합관리시스템 정보활용 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a14",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a15",
+     "name": "4대보험 사업자가입자명부",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a16",
+     "name": "3개년 부가가치세표준증명원",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a17",
+     "name": "게임제작업자 등록증",
+     "group": "해당되면",
+     "note": "해당시"
+    },
+    {
+     "id": "a18",
+     "name": "게임배급업자 등록증",
+     "group": "해당되면",
+     "note": "해당시"
+    },
+    {
+     "id": "a19",
+     "name": "법인등기부등본",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a20",
+     "name": "국세 및 지방세 납세증명서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a21",
+     "name": "4대보험료 완납 증명서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a22",
+     "name": "신용평가등급확인서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a23",
+     "name": "이행보증보험",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "과제당 지원금 5천만원(게임 고도화 개발·플랫폼 전환·QA 비용)",
    "ex": {
     "종류": {
@@ -3733,7 +6970,154 @@
     ],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "상용화 게임 또는 개발 진행 게임 보유 게임기업 · 전북 사업장 소재 대상",
+    "ev": [
+     {
+      "text": "스토어·플랫폼에 등록된 상용화 게임 1종 이상을 보유하거나, 현재 개발이 일정 수준 이상 진행된 게임을 보유한 게임기업",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+     },
+     {
+      "text": "전북특별자치도 내 사업장 소재 게임기업(지사의 경우 지원불가)",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "과제당 50,000천원 지원, 3개사 선정",
+     "ev": [
+      {
+       "text": "지원예산: 150,000천원(3개사), 과제당 50,000천원",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "중소기업기본법상 중소기업 해당 필요",
+     "ev": [
+      {
+       "text": "중소기업: 중소기업기본법 제2조 제1항 각 호에 해당하는 기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+      }
+     ]
+    },
+    "분야": {
+     "text": "상용화 게임 1종 이상 또는 개발 진행 게임 보유 게임기업",
+     "ev": [
+      {
+       "text": "스토어·플랫폼에 등록된 상용화 게임 1종 이상을 보유하거나, 현재 개발이 일정 수준 이상 진행된 게임을 보유한 게임기업",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+      }
+     ]
+    },
+    "소속": {
+     "text": "전북글로벌게임센터 교육 수료생 참여 기업 가산점",
+     "ev": [
+      {
+       "text": "전북글로벌게임센터 게임개발 전문인력 양성 교육 수료생 참여 기업 가산점",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+      }
+     ]
+    },
+    "신분": {
+     "text": "중소기업기본법상 중소기업 대상",
+     "ev": [
+      {
+       "text": "중소기업: 중소기업기본법 제2조 제1항 각 호에 해당하는 기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+      }
+     ]
+    },
+    "지역": {
+     "text": "전북 내 사업장 소재 게임기업(지사 불가)",
+     "ev": [
+      {
+       "text": "전북특별자치도 내 사업장 소재 게임기업(지사의 경우 지원불가)",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+      }
+     ]
+    },
+    "인원": {
+     "text": "개발 및 디자인 인력 3인 이상(기업대표 제외)",
+     "ev": [
+      {
+       "text": "신청일 기준, 참여인력 중 개발 및 디자인 인력 3인 이상인 기업(기업대표 제외)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "협약 후 2개월 이내 전북 본사 이전",
+     "ev": [
+      {
+       "text": "협약 후 2개월 이내 전북 본사 이전 필수",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "총사업비의 10% 이상 현금 자기부담금 매칭",
+     "ev": [
+      {
+       "text": "총사업비의 10% 이상 현금 자기부담금 매칭 필수(현물 불인정)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "신규인력 1명 이상 고용",
+     "ev": [
+      {
+       "text": "신규인력 1명 이상 고용(지원금 5천만원당 1명 이상 신규고용 필수)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+      }
+     ]
+    },
+    "의무3": {
+     "text": "협약일까지 게임제작업·배급업 등록 및 제출",
+     "ev": [
+      {
+       "text": "단, 선정 이후 협약일까지 게임제작업·배급업 등록 및 제출 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+      }
+     ]
+    },
+    "의무4": {
+     "text": "이행(지급)보증보험 제출 시 지원금 교부",
+     "ev": [
+      {
+       "text": "확정된 지원금에 대하여 이행(지급)보증보험 제출 시 지원금 교부",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+      }
+     ]
+    },
+    "의무5": {
+     "text": "협약종료 후 3개월 이내 상용화",
+     "ev": [
+      {
+       "text": "협약종료 후 3개월 이내 상용화(스토어 신규등록 또는 재등록, 콘텐츠 납품, 판매) 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177209"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g34",
@@ -3744,8 +7128,55 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177031",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177031",
-   "contact": null,
-   "documents": null,
+   "contact": "서울경제진흥원 게임팀 · 02-2124-2907 · kjh726@sba.seoul.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "사업신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "게임 플레이 영상",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "국세·지방세 완납증명서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "법인등기부등본",
+     "group": "해당되면",
+     "note": "법인사업자만 해당"
+    },
+    {
+     "id": "a6",
+     "name": "개인정보 수집 및 이용 동의서[별첨-1]",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "사업 안내 및 홍보 활용 동의서[별첨-2]",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "게임 및 기업소개서",
+     "group": "해당되면"
+    },
+    {
+     "id": "a9",
+     "name": "이행(지급)보증보험증권",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "사업화 지원금(편당 최대 15백만원), 벤츠 차량 내 게임 탑재 테스트 지원, GES 2026 전시·홍보 지원",
    "ex": {
     "종류": {
@@ -3872,7 +7303,94 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "서울 소재 중소 게임기업 대상, 마감일 기준 사업자 등록 완료 필요",
+    "ev": [
+     {
+      "text": "서울 소재 중소 게임기업(기업의 설립년도 및 업력에 제한 없음)",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177031"
+     },
+     {
+      "text": "모집 마감일시 기준 개인사업자 또는 법인사업자 등록이 완료되어야 함",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177031"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "편당 최대 15백만원 사업화 지원금(개발비)",
+     "ev": [
+      {
+       "text": "사업화 지원금 지원(편당 최대 15백만원) : 게임콘텐츠 개발비(인건비 등)",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177031"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "마감일 기준 개인 또는 법인사업자 등록 완료 필요",
+     "ev": [
+      {
+       "text": "모집 마감일시 기준 개인사업자 또는 법인사업자 등록이 완료되어야 함",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177031"
+      }
+     ]
+    },
+    "분야": {
+     "text": "서울 소재 중소 게임기업 대상",
+     "ev": [
+      {
+       "text": "지원대상 : 서울 소재 중소 게임기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177031"
+      }
+     ]
+    },
+    "신분": {
+     "text": "중소 게임기업 대상, 설립년도·업력 제한 없음",
+     "ev": [
+      {
+       "text": "서울 소재 중소 게임기업(기업의 설립년도 및 업력에 제한 없음)",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177031"
+      }
+     ]
+    },
+    "지역": {
+     "text": "사업자등록증으로 서울 소재 확인 필요",
+     "ev": [
+      {
+       "text": "모집 마감일시 기준, 사업자등록증을 통해 서울 소재임을 확인할 수 있어야 함",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177031"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "지원금 지급 전 이행(지급)보증보험증권 제출 필수",
+     "ev": [
+      {
+       "text": "사업화 지원금 지급 전 이행(지급)보증보험증권 제출 필수",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177031"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "회계정산수수료 250,000원(VAT 포함) 부담",
+     "ev": [
+      {
+       "text": "회계정산수수료는 250,000원(VAT 포함)입니다.",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177031"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g35",
@@ -3883,8 +7401,89 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177024",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177024",
-   "contact": null,
-   "documents": null,
+   "contact": "서울경제진흥원 게임팀 · 02-2124-2904 · yul49@sba.seoul.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "사업신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "게임동영상",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "사업신청 기본사항",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "국세·지방세 납입증명서 (공고일 기준 3개월 이내)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "사업자등록증 (공고일 기준 3개월 이내)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "법인등기부등본 (공고일 기준 3개월 이내)",
+     "group": "해당되면",
+     "note": "법인사업자"
+    },
+    {
+     "id": "a7",
+     "name": "대표자 주민등록등본 (공고일 기준 3개월 이내)",
+     "group": "해당되면",
+     "note": "개인사업자"
+    },
+    {
+     "id": "a8",
+     "name": "요약 재무제표",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a9",
+     "name": "개인정보 수집 및 이용 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a10",
+     "name": "사업안내 및 홍보 활용 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a11",
+     "name": "선정심사위원 추첨표",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a12",
+     "name": "게임콘텐츠 및 기업소개서",
+     "group": "해당되면"
+    },
+    {
+     "id": "a13",
+     "name": "가점사항 증빙서류 사본",
+     "group": "해당되면",
+     "note": "가점 해당 시 제출"
+    },
+    {
+     "id": "a14",
+     "name": "입주계약서",
+     "group": "해당되면",
+     "note": "24~26년 서울게임콘텐츠센터, 서울창업허브 입주기업"
+    },
+    {
+     "id": "a15",
+     "name": "인증확인서",
+     "group": "해당되면",
+     "note": "하이서울기업"
+    }
+   ],
    "benefit": "차이나조이·BIC·지스타 서울관 전시 공간, 비즈매칭, 통역, 홍보 등 게임마켓 참가 지원",
    "ex": {
     "종류": {
@@ -4023,7 +7622,109 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "공고일 기준 서울 소재 중소 게임개발사·퍼블리셔 대상",
+    "ev": [
+     {
+      "text": "공고일 기준 서울 소재 중소 게임개발사/퍼블리셔",
+      "source": "첨부",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177024"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "서울관 전시 공간 및 비즈니스 테이블 제공",
+     "ev": [
+      {
+       "text": "서울관 전시 공간 및 비즈니스 테이블 제공",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177024"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "사업자등록증으로 서울 소재 확인 필요",
+     "ev": [
+      {
+       "text": "공고일 기준 서울 소재 기업(사업자등록증을 통해 서울 소재 확인할 수 있어야 함)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177024"
+      }
+     ]
+    },
+    "분야": {
+     "text": "중소 게임개발사·퍼블리셔 대상",
+     "ev": [
+      {
+       "text": "공고일 기준 서울 소재 중소 게임개발사/퍼블리셔",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177024"
+      }
+     ]
+    },
+    "소속": {
+     "text": "서울게임콘텐츠센터·서울창업허브 입주기업 가점",
+     "ev": [
+      {
+       "text": "24~26년 서울게임콘텐츠센터, 서울창업허브 입주기업: 입주계약서",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177024"
+      }
+     ]
+    },
+    "신분": {
+     "text": "서울 소재 중소 게임기업 중 조건 모두 충족 필요",
+     "ev": [
+      {
+       "text": "서울 소재 중소 게임개발사/퍼블리셔 중 아래 ➀ ~ ➂의 조건을 모두 충족하는 경우",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177024"
+      }
+     ]
+    },
+    "지역": {
+     "text": "공고일 기준 서울 소재 기업 대상",
+     "ev": [
+      {
+       "text": "공고일 기준 서울 소재 기업(사업자등록증을 통해 서울 소재 확인할 수 있어야 함)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177024"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "기업당 1명 이상 현장 참가 및 상주 필수",
+     "ev": [
+      {
+       "text": "기업당 1명 이상 전시회 현장 참가 및 상주 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177024"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "지원 내용 외 발생 비용 일체 자부담",
+     "ev": [
+      {
+       "text": "위 세부 지원 내용 외 발생 비용 일체",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177024"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "출시 완료되어 서비스될 게임콘텐츠 보유 필요",
+     "ev": [
+      {
+       "text": "공고일 기준 출시 완료되어 서비스될 예정인 게임콘텐츠를 보유한 기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177024"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g36",
@@ -4034,7 +7735,7 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900",
-   "contact": null,
+   "contact": "문화콘텐츠사업팀 · 063-282-3762 · pys0267@jcon.or.kr",
    "documents": null,
    "benefit": "AI 활용 인디게임 제작 지원금 과제당 최대 5천만원(6개 과제)",
    "ex": {
@@ -4196,7 +7897,129 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "공고일 기준 3년 이내 게임 스타트업(예비창업자 포함) 대상",
+    "ev": [
+     {
+      "text": "게임콘텐츠 기획∙개발이 가능하며 공고일 기준 3년 이내의 스타트업 (예비창업자 포함)",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "AI 기반 게임 구성 요소 활용 게임 제작 지원",
+     "ev": [
+      {
+       "text": "(과제당 최대      - AI 기반 게임 구성 요소2)를 활용한 게임 제작을 위한 인건비 지원 및 게임 개발",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "공고일 기준 3년 이내 스타트업(예비창업자 포함)",
+     "ev": [
+      {
+       "text": "게임콘텐츠 기획∙개발이 가능하며 공고일 기준 3년 이내의 스타트업 (예비창업자 포함)",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900"
+      }
+     ]
+    },
+    "분야": {
+     "text": "전 분야 게임 콘텐츠 시제품 제작 대상",
+     "ev": [
+      {
+       "text": "전 분야 게임 콘텐츠의 시제품 제작(개발)에 대한 직접비",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900"
+      }
+     ]
+    },
+    "소속": {
+     "text": "전북글로벌게임센터 교육 수료생 참여 시 가산점",
+     "ev": [
+      {
+       "text": "전북글로벌게임센터 게임개발 전문인력양성 교육 수료생 참여 기업 가산점(교육 수료증 제출 필수)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900"
+      }
+     ]
+    },
+    "신분": {
+     "text": "3년 이내 스타트업 및 예비창업자 신청 가능",
+     "ev": [
+      {
+       "text": "게임콘텐츠 기획∙개발이 가능하며 공고일 기준 3년 이내의 스타트업 (예비창업자 포함)",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900"
+      }
+     ]
+    },
+    "지역": {
+     "text": "도외기업은 협약 후 2개월 이내 전북 본사 이전",
+     "ev": [
+      {
+       "text": "협약 후 2개월 이내 전북 본사 이전 필수",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "협약 후 2개월 이내 전북 본사 이전 필수",
+     "ev": [
+      {
+       "text": "협약 후 2개월 이내 전북 본사 이전 필수",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "예비창업자는 협약일 기준 2개월 이내 전북 내 사업자 등록",
+     "ev": [
+      {
+       "text": "(예비창업자) 협약일 기준 2개월 이내 전북특별자치도 내 사업자 등록 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "총 사업비의 10% 이상 현금 자부담 필수",
+     "ev": [
+      {
+       "text": "총 사업비의 10% 이상 현금 자부담금 매칭 필수(현물 불인정)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900"
+      }
+     ]
+    },
+    "의무3": {
+     "text": "지원 금액별 1명 이상 신규고용 필수",
+     "ev": [
+      {
+       "text": "지원 금액별 1명 이상 신규고용 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900"
+      }
+     ]
+    },
+    "의무4": {
+     "text": "이행(지급)보증보험 제출 시 지원금 교부",
+     "ev": [
+      {
+       "text": "확정된 지원금에 대하여 이행(지급)보증보험 제출 시 지원금 교부",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176900"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g37",
@@ -4207,8 +8030,134 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899",
-   "contact": null,
-   "documents": null,
+   "contact": "문화콘텐츠사업팀 · 063-282-3776 · leehb4710@jcon.or.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "표지 및 과제신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "과제소개서 (제1호 서식)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "세부 사업계획서 (제2호 서식)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "사업비 산출내역서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "정부지원 수혜실적 및 개발 프로젝트 내역 (제4호 서식)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "지원사업 상용화 추진실적 (제5호 서식)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "참여인력 투입계획 (제6호 서식)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "퍼블리싱 증빙자료",
+     "group": "해당되면",
+     "note": "해당시"
+    },
+    {
+     "id": "a9",
+     "name": "교육 수료증",
+     "group": "해당되면",
+     "note": "해당시"
+    },
+    {
+     "id": "a10",
+     "name": "지원업체 참여제한 체크리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a11",
+     "name": "중복지원 여부 확인서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a12",
+     "name": "개인정보 수집‧이용‧제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a13",
+     "name": "중소기업 지원사업 통합관리시스템 정보활용 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a14",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a15",
+     "name": "4대보험 사업자가입자명부",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a16",
+     "name": "3개년 부가가치세표준증명원",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a17",
+     "name": "게임제작업자 등록증",
+     "group": "해당되면",
+     "note": "해당시"
+    },
+    {
+     "id": "a18",
+     "name": "게임배급업자 등록증",
+     "group": "해당되면",
+     "note": "해당시"
+    },
+    {
+     "id": "a19",
+     "name": "법인등기부등본",
+     "group": "해당되면",
+     "note": "개인사업자의 경우, 해당 사항 없음"
+    },
+    {
+     "id": "a20",
+     "name": "국세 및 지방세 납세증명서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a21",
+     "name": "4대보험료 완납 증명서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a22",
+     "name": "신용평가등급확인서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a23",
+     "name": "협약서 등 서류제출",
+     "group": "선정 후"
+    },
+    {
+     "id": "a24",
+     "name": "이행보증보험",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "과제당 125,000천원 내외 게임 제작지원금(4개 과제)",
    "ex": {
     "종류": {
@@ -4381,7 +8330,149 @@
     ],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "게임콘텐츠 기획∙제작∙배급이 가능한 게임기업(개인 또는 법인사업자) 대상",
+    "ev": [
+     {
+      "text": "게임콘텐츠 기획∙제작∙배급이 가능한 게임기업(개인 또는 법인사업자)",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "과제당 125,000천원 내외 지원",
+     "ev": [
+      {
+       "text": "(과제당 125,000천원 내외)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "개인 또는 법인사업자 필요",
+     "ev": [
+      {
+       "text": "게임콘텐츠 기획∙제작∙배급이 가능한 게임기업(개인 또는 법인사업자)",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임콘텐츠 기획∙제작∙배급 분야",
+     "ev": [
+      {
+       "text": "게임콘텐츠 기획∙제작∙배급이 가능한 게임기업(개인 또는 법인사업자)",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+      }
+     ]
+    },
+    "소속": {
+     "text": "전문인력 양성 교육 수료생 참여 기업 가산점",
+     "ev": [
+      {
+       "text": "전북글로벌게임센터 게임개발 전문인력 양성 교육 수료생 참여 기업 가산점",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+      }
+     ]
+    },
+    "신분": {
+     "text": "게임기업(개인 또는 법인사업자) 대상",
+     "ev": [
+      {
+       "text": "게임콘텐츠 기획∙제작∙배급이 가능한 게임기업(개인 또는 법인사업자)",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+      }
+     ]
+    },
+    "지역": {
+     "text": "협약 후 2개월 이내 전북 본사 이전 필수",
+     "ev": [
+      {
+       "text": "협약 후 2개월 이내 전북 본사 이전 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+      }
+     ]
+    },
+    "인원": {
+     "text": "개발 및 디자인 인력 3인 이상 기업(대표 제외)",
+     "ev": [
+      {
+       "text": "신청일 기준, 참여인력 중 개발 및 디자인 인력 3인 이상인 기업(기업대표 제외)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "협약 후 2개월 이내 전북 본사 이전",
+     "ev": [
+      {
+       "text": "협약 후 2개월 이내 전북 본사 이전 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "총사업비의 10% 이상 현금 자기부담금",
+     "ev": [
+      {
+       "text": "총사업비의 10% 이상 자기부담금(현금) 매칭 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "신규고용인력 2명 이상 고용",
+     "ev": [
+      {
+       "text": "신규고용인력 2명 이상(지원금 5천만원당 1명 이상의 신규고용 필수)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+      }
+     ]
+    },
+    "의무3": {
+     "text": "협약종료 후 3개월 이내 상용화",
+     "ev": [
+      {
+       "text": "협약종료 후 3개월 이내 상용화(스토어 신규등록 또는 재등록, 콘텐츠 납품, 판매) 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+      }
+     ]
+    },
+    "의무4": {
+     "text": "이행(지급)보증보험 발행",
+     "ev": [
+      {
+       "text": "확정된 지원금에 대한 이행(지급)보증보험 발행",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+      }
+     ]
+    },
+    "의무5": {
+     "text": "협약일까지 게임제작업·배급업 등록 및 제출",
+     "ev": [
+      {
+       "text": "※ 단, 선정 이후 협약일까지 게임제작업·배급업 등록 및 제출 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176899"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g38",
@@ -4392,8 +8483,106 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176898",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176898",
-   "contact": null,
-   "documents": null,
+   "contact": "문화콘텐츠사업팀 · 063-282-2602 · h_n39@jcon.or.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "사업신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "운영계획서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "산출내역서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "참여인력 이력사항",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "인턴 채용계획",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "지원업체 참여제한 체크리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "중복지원 금지 확약서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "개인정보 수집·이용·제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a9",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a10",
+     "name": "4대보험 사업장가입자명부",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a11",
+     "name": "인턴 거주 증빙자료",
+     "group": "해당되면",
+     "note": "공고일 이후 채용된 신규인력의 경우 제출"
+    },
+    {
+     "id": "a12",
+     "name": "법인등기부등본",
+     "group": "해당되면",
+     "note": "법인만 해당"
+    },
+    {
+     "id": "a13",
+     "name": "국세 및 지방세 완납증명원",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a14",
+     "name": "표준재무제표",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a15",
+     "name": "최종사업계획서",
+     "group": "선정 후"
+    },
+    {
+     "id": "a16",
+     "name": "인감증명서(법인)",
+     "group": "선정 후"
+    },
+    {
+     "id": "a17",
+     "name": "사용인감계",
+     "group": "선정 후"
+    },
+    {
+     "id": "a18",
+     "name": "4대보험 납세증명서",
+     "group": "선정 후"
+    },
+    {
+     "id": "a19",
+     "name": "중소기업확인서",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "인턴 1인당 인건비 최대 1,000만원(월 200만원×3개월, 정규직 전환 시 2개월 추가), 기업당 최대 3명",
    "ex": {
     "종류": {
@@ -4521,7 +8710,99 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "전북 본사 소재 게임 기업 대상(지사 지원 불가)",
+    "ev": [
+     {
+      "text": "공고일 기준 전북특별자치도 본사 소재 게임 기업(지사 지원 불가)",
+      "source": "첨부",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176898"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "인턴 1인당 총 인건비 1,000만원, 최대 5개월 지원",
+     "ev": [
+      {
+       "text": "지역청년인재* 채용 인턴 1인당 총 인건비 1,000만원, 최대 5개월 지원",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176898"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "공고일 기준 사업자등록 된 개인·법인사업자",
+     "ev": [
+      {
+       "text": "공고일 기준 사업자등록이 되어있는 개인사업자 또는 법인사업자",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176898"
+      }
+     ]
+    },
+    "분야": {
+     "text": "전북 소재 게임콘텐츠 관련 분야",
+     "ev": [
+      {
+       "text": "전북특별자치도 소재 게임콘텐츠 관련분야",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176898"
+      }
+     ]
+    },
+    "신분": {
+     "text": "전북 도내 게임 관련 개인·법인사업자",
+     "ev": [
+      {
+       "text": "전북특별자치도 도내 기업으로 게임관련 개인사업자 또는 법인사업자",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176898"
+      }
+     ]
+    },
+    "지역": {
+     "text": "전북 본사 소재 게임 기업(지사 불가)",
+     "ev": [
+      {
+       "text": "공고일 기준 전북특별자치도 본사 소재 게임 기업(지사 지원 불가)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176898"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "총 사업비 10% 이상 현금 자기부담금 필수",
+     "ev": [
+      {
+       "text": "총 사업비의 10% 이상 자기부담금(현금) 매칭 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176898"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "협약일 이후 2개월내 신규 채용 필요",
+     "ev": [
+      {
+       "text": "우선 협약 기업이 협약일 이후 2개월내 신규 채용을 미달성할 시 협약 취소",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176898"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "사업기간 내 전북 본사 사업자등록 유지",
+     "ev": [
+      {
+       "text": "선정기업은 사업기간 내 전북특별자치도 본사 사업자등록 유지",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176898"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g39",
@@ -4532,8 +8813,46 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176806",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176806",
-   "contact": null,
-   "documents": null,
+   "contact": "경기콘텐츠진흥원 게임산업팀 · 031-776-4792 · ram@gcon.or.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "지원서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "프로젝트 계획서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "지원기업 투자유치 현황",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "중소기업빅데이터플랫폼 기업(신용)정보 수집 이용 제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "팀 및 프로젝트 소개 PPT",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "참고영상(프로젝트 관련 영상 한정)",
+     "group": "해당되면",
+     "note": "선택"
+    },
+    {
+     "id": "a7",
+     "name": "외부 시연 및 수상 증명자료",
+     "group": "해당되면",
+     "note": "선택"
+    }
+   ],
    "benefit": "팀당 프로젝트 지원금 600만원, 멘토링·창업특강·공용개발공간·BIC 부스 등 창업지원 프로그램, 우수 3팀 후속지원금 500만원 및 상용화 예산 1천만원",
    "ex": {
     "종류": {
@@ -4682,7 +9001,109 @@
     ],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "경기도 내 게임 창업 희망 인디게임 예비 창업자(개인 또는 4인 이하 팀) 대상",
+    "ev": [
+     {
+      "text": "모집대상 : 도내 게임 기업 창업을 희망하는 인디게임 예비 창업자(개인 또는 4인 이하 팀)",
+      "source": "첨부",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176806"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "팀당 프로젝트 지원금 600만원",
+     "ev": [
+      {
+       "text": "팀당 프로젝트 지원금 600만원",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176806"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "경기도 주소지로 신규 창업 가능해야 함",
+     "ev": [
+      {
+       "text": "경기도 도내 주소지로 ‘신규 창업’이 가능한 자",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176806"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임 기업 창업 희망 인디게임 예비 창업자",
+     "ev": [
+      {
+       "text": "도내 게임 기업 창업을 희망하는 인디게임 예비 창업자(개인 또는 4인 이하 팀)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176806"
+      }
+     ]
+    },
+    "신분": {
+     "text": "인디게임 예비 창업자 대상",
+     "ev": [
+      {
+       "text": "도내 게임 기업 창업을 희망하는 인디게임 예비 창업자(개인 또는 4인 이하 팀)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176806"
+      }
+     ]
+    },
+    "지역": {
+     "text": "경기도 주소지로 신규 창업 필요",
+     "ev": [
+      {
+       "text": "경기도 도내 주소지로 ‘신규 창업’이 가능한 자",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176806"
+      }
+     ]
+    },
+    "인원": {
+     "text": "개인 또는 4인 이하 팀",
+     "ev": [
+      {
+       "text": "개인 또는 4인 이하 팀",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176806"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "신규 창업 불가 시 선정 취소 가능",
+     "ev": [
+      {
+       "text": "※ 신규 창업 불가할 시 선정 취소 및 차순위 팀 선정 가능",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176806"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "교육 프로그램 출석률 80% 필요",
+     "ev": [
+      {
+       "text": "창업과정 교육 프로그램 중 출석률 80% 가능한 자 (필수 출석일 포함 주3회 자율 출석)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176806"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "행사일 기준 시연 가능한 빌드 준비 필수",
+     "ev": [
+      {
+       "text": "※ 행사일 기준 시연 가능한 빌드 필수 준비 (8.14. ~ 8.16.)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176806"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g40",
@@ -4693,8 +9114,90 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176711",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176711",
-   "contact": null,
-   "documents": null,
+   "contact": "경남문화예술진흥원 · 055-230-8871 · jinsr@gcaf.or.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "과제신청서 및 과제요약서 (서식1,2)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "과제 요약서 및 과제수행계획서(서식 2, 3, 4, 5)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "사업자부담금확약서(서식6)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "정부지원 수혜실적(서식7)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "중복지원 여부 확인서(서식8)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "참여제한체크리스트(서식9)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "개인정보 수집‧이용‧제공 동의서(서식10)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "발표평가 PPT (자유양식)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a9",
+     "name": "사업자등록증 및 법인등기부등본",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a10",
+     "name": "4대보험 가입자 명부(공고일 이후 기준)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a11",
+     "name": "대표자 주민등록등본",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a12",
+     "name": "게임IP 권리 관계 증빙자료(저작권 포함 사업화 권리 확인서)",
+     "group": "해당되면",
+     "note": "해당시 제출"
+    },
+    {
+     "id": "a13",
+     "name": "기타(과제신청서에 기입한 내용을 확인할 수 있는 자료, 과제를 설명할 수 있는 이외 시청각 참고자료, 포트폴리오 , 회사소개서 등 선정평가를 위해 필요하다고 판단되는 기타자료 등)",
+     "group": "조건 확인"
+    },
+    {
+     "id": "a14",
+     "name": "게임제작업자 등록증",
+     "group": "조건 확인"
+    },
+    {
+     "id": "a15",
+     "name": "성희롱 예방교육 이수 결과보고서",
+     "group": "선정 후"
+    },
+    {
+     "id": "a16",
+     "name": "이행(지급) 보증보험 증권",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "인디게임 제작비 과제당 2천만~4천만원 차등 지원 및 액셀러레이팅 프로그램",
    "ex": {
     "종류": {
@@ -4849,7 +9352,109 @@
      }
     ]
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "게임분야 예비창업자 ~ 창업 5년 이내 게임제작업 등록기업 대상",
+    "ev": [
+     {
+      "text": "게임분야 예비창업자 ~ 창업 5년 이내 게임제작업 등록기업",
+      "source": "첨부",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176711"
+     }
+    ]
+   },
+   "condSummary": {
+    "사업자": {
+     "text": "예비창업자는 협약기간 내 사업자·게임제작업 등록 필요",
+     "ev": [
+      {
+       "text": "(예비창업자) 협약기간 내 사업자 및 게임제작업 등록 완료 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176711"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임분야 예비창업자 또는 게임제작업 등록기업",
+     "ev": [
+      {
+       "text": "게임분야 예비창업자 ~ 창업 5년 이내 게임제작업 등록기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176711"
+      }
+     ]
+    },
+    "신분": {
+     "text": "예비창업자 ~ 창업 5년 이내 기업 대상",
+     "ev": [
+      {
+       "text": "게임분야 예비창업자 ~ 창업 5년 이내 게임제작업 등록기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176711"
+      }
+     ]
+    },
+    "지역": {
+     "text": "도외 기업은 협약 후 2개월 이내 경남 본사 이전 필수",
+     "ev": [
+      {
+       "text": "※ 도외 기업 협약 후 2개월 이내 경남 지역 본사 이전 필수, 도외 창업자 경남 지역 창업 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176711"
+      }
+     ]
+    },
+    "연령": {
+     "text": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
+     "ev": [
+      {
+       "text": "만 20세 이상 ~ 만 39세 이하, 만 40세 이상",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176711"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "도외 기업은 협약 후 2개월 이내 경남 본사 이전",
+     "ev": [
+      {
+       "text": "(도외 기업) 협약 후 2개월 이내 경남 본사 이전 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176711"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "예비창업자는 협약기간 내 사업자·게임제작업 등록",
+     "ev": [
+      {
+       "text": "(예비창업자) 협약기간 내 사업자 및 게임제작업 등록 완료 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176711"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "지원금의 10% 현금 자부담 필수",
+     "ev": [
+      {
+       "text": "지원금의 10% (현금) 자부담 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176711"
+      }
+     ]
+    },
+    "의무3": {
+     "text": "협약 시 이행(지급) 보증보험 증권 1부 제출",
+     "ev": [
+      {
+       "text": "협약 체결 시 확정된 지원금에 대하여 이행(지급) 보증보험 증권 1부를 제출 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176711"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g41",
@@ -4860,8 +9465,83 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176685",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176685",
-   "contact": null,
-   "documents": null,
+   "contact": "(재)전북특별자치도 콘텐츠융합진흥원 문화콘텐츠사업팀 · 063-282-3776 / leehb4710@jcon.or.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "입주신청서 및 사업계획서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "사업자등록증(사본)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "사업장 가입자 명부",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "23∼25년도 표준재무제표",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "부가가치세과세표준증명원",
+     "group": "해당되면",
+     "note": "개인사업자의 경우"
+    },
+    {
+     "id": "a6",
+     "name": "우대될 수 있는 증빙서류",
+     "group": "해당되면",
+     "note": "해당시 제출"
+    },
+    {
+     "id": "a7",
+     "name": "국세 및 지방세 완납증명원",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "신용평가등급 확인서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a9",
+     "name": "법인등기부등본",
+     "group": "조건 확인"
+    },
+    {
+     "id": "a10",
+     "name": "법인인감증명서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a11",
+     "name": "개인 인감증명서",
+     "group": "해당되면",
+     "note": "개인사업자의 경우"
+    },
+    {
+     "id": "a12",
+     "name": "신용정보 제공․활용․조회 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a13",
+     "name": "신규인력 채용계획",
+     "group": "해당되면",
+     "note": "해당시"
+    },
+    {
+     "id": "a14",
+     "name": "발표자료",
+     "group": "꼭 낼"
+    }
+   ],
    "benefit": "전북 글로벌게임센터 전용 사무공간·특화시설·장비 제공 및 컨설팅·홍보 지원",
    "ex": {
     "종류": {
@@ -5010,7 +9690,109 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "예비창업자 및 도내‧외 게임콘텐츠 관련 기업 대상",
+    "ev": [
+     {
+      "text": "예비창업자 및 도내‧외 사업장을 보유한 게임콘텐츠 관련 기업",
+      "source": "첨부",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176685"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "전용 사무공간 및 특화시설 이용 지원",
+     "ev": [
+      {
+       "text": "전용 사무공간 제공 및 각종 특화시설이용",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176685"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "예비창업자 또는 사업장 보유 기업 신청 가능",
+     "ev": [
+      {
+       "text": "예비창업자 및 도내‧외 사업장을 보유한 게임콘텐츠 관련 기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176685"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임콘텐츠 관련 기업 대상",
+     "ev": [
+      {
+       "text": "예비창업자 및 도내‧외 사업장을 보유한 게임콘텐츠 관련 기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176685"
+      }
+     ]
+    },
+    "신분": {
+     "text": "게임콘텐츠 관련 기업 및 예비창업자 모집",
+     "ev": [
+      {
+       "text": "모집대상 : 도내‧외 게임콘텐츠 관련 기업 및 예비창업자",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176685"
+      }
+     ]
+    },
+    "지역": {
+     "text": "전북 이전 미완료 기업도 신청 대상에 포함",
+     "ev": [
+      {
+       "text": "사업신청일 기준 전북특별자치도 내로 이전이 완료되지 않은 기업의",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176685"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "입주계약일 이후 1개월 이내 본사 이전 필요",
+     "ev": [
+      {
+       "text": "선정(입주계약)일 이후 1개월 이내 본사이전 완료 必",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176685"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "입주계약일 이후 1개월 이내 사업자 등록 필요",
+     "ev": [
+      {
+       "text": "선정(입주계약)일 이후 1개월 이내 사업자 등록 완료 必",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176685"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "입주 보증금 1㎡ 당 24,000원 부담",
+     "ev": [
+      {
+       "text": "입주 보증금 계약면적 1㎡ 당 24,000원",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176685"
+      }
+     ]
+    },
+    "의무3": {
+     "text": "입주실 규모별 적정 상주인력 충족 필요",
+     "ev": [
+      {
+       "text": "입주기간 내 입주지원실 규모별 적정인력(상주인력) 불충족시 퇴거조치 될 수 있음.",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176685"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g42",
@@ -5021,8 +9803,25 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176599",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176599",
-   "contact": null,
-   "documents": null,
+   "contact": "경기콘텐츠진흥원 게임산업팀 · 031-776-4790 · sagehj@gcon.or.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "사업신청서",
+     "group": "조건 확인"
+    },
+    {
+     "id": "a2",
+     "name": "동의서 및 서약서",
+     "group": "조건 확인"
+    },
+    {
+     "id": "a3",
+     "name": "발표자료",
+     "group": "해당되면",
+     "note": "발표자료 활용 시"
+    }
+   ],
    "benefit": "분야별 게임 제작 지원금(IP융합 최대 1억 1천만원, AI융합 5천만원, 하이브리드 캐주얼 최대 2천5백만원) 및 FGT 연계지원",
    "ex": {
     "종류": {
@@ -5126,7 +9925,69 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "경기도 소재 법인·개인사업자 게임개발사 대상",
+    "ev": [
+     {
+      "text": "지원접수일 기준, 경기도 소재 법인/개인사업자 게임개발사",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176599"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "IP융합 분야 4개사 지원",
+     "ev": [
+      {
+       "text": "IP융합 4개사, 최대 1억 1천만원~9천만원",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176599"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "법인 또는 개인사업자 필요",
+     "ev": [
+      {
+       "text": "지원접수일 기준, 경기도 소재 법인/개인사업자 게임개발사",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176599"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임개발사 대상",
+     "ev": [
+      {
+       "text": "지원접수일 기준, 경기도 소재 법인/개인사업자 게임개발사",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176599"
+      }
+     ]
+    },
+    "신분": {
+     "text": "법인/개인사업자 게임개발사만 가능",
+     "ev": [
+      {
+       "text": "지원접수일 기준, 경기도 소재 법인/개인사업자 게임개발사",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176599"
+      }
+     ]
+    },
+    "지역": {
+     "text": "지원접수일 기준 경기도 소재 필수",
+     "ev": [
+      {
+       "text": "지원접수일 기준, 경기도 소재 법인/개인사업자 게임개발사",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176599"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "g43",
@@ -5137,8 +9998,84 @@
    "deadlineTime": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176526",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176526",
-   "contact": null,
-   "documents": null,
+   "contact": "서울경제진흥원(SBA) 게임팀 · 02-2124-2902 · gamecenter@sba.seoul.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "[서식 1] 사업 신청서 (제작/마케팅 부문)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "[서식 2] 사업 추진 계획서 (제작/마케팅 부문)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "[서식 3] 개인정보 수집 및 이용 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "[서식 4] 사업안내 및 홍보활용 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "[서식 5] 선정 심사위원 구성 추첨표",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "게임 기획 및 제작 개요, 사업 전략 등 게임소개서",
+     "group": "해당되면",
+     "note": "필요시 제출"
+    },
+    {
+     "id": "a7",
+     "name": "개발사의 이전 작품 및 주요 성과(포트폴리오)",
+     "group": "해당되면",
+     "note": "필요시 제출"
+    },
+    {
+     "id": "a8",
+     "name": "국세·지방세 납입증명서(신청 월 기준)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a9",
+     "name": "최근 3년간 결산재무제표",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a10",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a11",
+     "name": "법인등기부등본",
+     "group": "해당되면",
+     "note": "법인사업자의 경우"
+    },
+    {
+     "id": "a12",
+     "name": "대표자 주민등록등본",
+     "group": "해당되면",
+     "note": "개인사업자의 경우"
+    },
+    {
+     "id": "a13",
+     "name": "발표심사자료",
+     "group": "해당되면",
+     "note": "서면심사 완료 후 발표심사 시 제출"
+    },
+    {
+     "id": "a14",
+     "name": "지급보증보험증권",
+     "group": "선정 후"
+    }
+   ],
    "benefit": "게임콘텐츠 제작·마케팅 사업지원금(기업당 1,000만~4,000만 원) 및 입주 공간·투자 연계 등",
    "ex": {
     "종류": {
@@ -5260,7 +10197,89 @@
     "인원": [],
     "연령": []
    },
-   "chk": null
+   "chk": null,
+   "summary": {
+    "text": "개발 또는 마케팅 중인 게임콘텐츠를 보유한 서울 소재 중소게임 기업 대상",
+    "ev": [
+     {
+      "text": "개발 또는 국내외 마케팅 진행 중인 게임콘텐츠를 보유한 서울 소재 중소게임 기업",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176526"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "13편(13개사) 내외 지원, 사업지원금 총 3.3억 원",
+     "ev": [
+      {
+       "text": "지원규모: 13편(13개사) 내외, 사업지원금 총 3.3억 원",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176526"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "사업자등록증 제출 필요",
+     "ev": [
+      {
+       "text": "사업자등록증",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176526"
+      }
+     ]
+    },
+    "분야": {
+     "text": "개발 또는 마케팅 중인 게임콘텐츠 보유 기업 대상",
+     "ev": [
+      {
+       "text": "개발 또는 국내외 마케팅 진행 중인 게임콘텐츠를 보유한 서울 소재 중소게임 기업",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176526"
+      }
+     ]
+    },
+    "신분": {
+     "text": "서울 소재 중소게임 기업 대상",
+     "ev": [
+      {
+       "text": "개발 또는 국내외 마케팅 진행 중인 게임콘텐츠를 보유한 서울 소재 중소게임 기업",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176526"
+      }
+     ]
+    },
+    "지역": {
+     "text": "기업 소재지가 서울이 아니면 지원 제한",
+     "ev": [
+      {
+       "text": "기업 소재지가 서울이 아닌 기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176526"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "협약기간 중 사업자 소재지 서울 유지 필요",
+     "ev": [
+      {
+       "text": "선정된 기업이 협약기간 중에 사업자 소재지가 서울 소재가 아닌게 된 경우, 지원금",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176526"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "선정 후 지급보증보험증권 제출 필수",
+     "ev": [
+      {
+       "text": "선정 후 사업지원금 지급을 위한 지급보증보험증권 제출 필수",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176526"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "bPBLN_000000000119967",
@@ -5272,8 +10291,81 @@
    "deadlineText": "예산 소진시까지",
    "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119967",
    "applyUrl": "https://www.bojo.go.kr/bojo.do?popShareUrl=/ia/getIA005100Popup.do?&bsnsyear=&wdrLcgvCode=&labSfrndCode=&manageBsnsId=&nttId=202641000000400100009A&pid=POPUP&title=%EA%B3%B5%EB%AA%A8%EC%A0%95%EB%B3%B4",
-   "contact": null,
-   "documents": null,
+   "contact": "문화콘텐츠사업팀 · 063-282-2602 · h_n39@jcon.or.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "사업신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "운영계획서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "산출내역서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "참여인력 이력사항",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "인턴 채용계획",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "지원업체 참여제한 체크리스트",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "중복지원 금지 확약서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "개인정보 수집·이용·제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a9",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a10",
+     "name": "4대보험 사업장가입자명부",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a11",
+     "name": "인턴 거주 증빙자료",
+     "group": "해당되면",
+     "note": "공고일 이후 채용된 신규인력의 경우"
+    },
+    {
+     "id": "a12",
+     "name": "법인등기부등본",
+     "group": "해당되면",
+     "note": "법인만 해당"
+    },
+    {
+     "id": "a13",
+     "name": "국세 및 지방세 완납증명원",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a14",
+     "name": "표준재무제표",
+     "group": "꼭 낼"
+    }
+   ],
    "benefit": "지역청년인재 채용 인턴 1인당 총 인건비 1,000만원, 최대 5개월 지원(기업당 최대 3명)",
    "ex": {
     "종류": {
@@ -5402,7 +10494,99 @@
     "연령": []
    },
    "chk": null,
-   "collectedAt": "2026-11-20T12:19:14+09:00"
+   "collectedAt": "2026-11-20T12:19:14+09:00",
+   "summary": {
+    "text": "전북특별자치도 본사 소재 게임 기업 대상",
+    "ev": [
+     {
+      "text": "공고일 기준 전북특별자치도 본사 소재 게임 기업(지사 지원 불가)",
+      "source": "첨부",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119967"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "인턴 1인당 인건비 1,000만원, 최대 5개월 지원",
+     "ev": [
+      {
+       "text": "지역청년인재* 채용 인턴 1인당 총 인건비 1,000만원, 최대 5개월 지원",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119967"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "공고일 기준 개인 또는 법인 사업자등록 필요",
+     "ev": [
+      {
+       "text": "공고일 기준 사업자등록이 되어있는 개인사업자 또는 법인사업자",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119967"
+      }
+     ]
+    },
+    "분야": {
+     "text": "전북 소재 게임콘텐츠 관련분야, 지사 불가",
+     "ev": [
+      {
+       "text": "전북특별자치도 소재 게임콘텐츠 관련분야 ※지사지원불가",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119967"
+      }
+     ]
+    },
+    "신분": {
+     "text": "전북 도내 게임관련 개인·법인사업자 대상",
+     "ev": [
+      {
+       "text": "전북특별자치도 도내 기업으로 게임관련 개인사업자 또는 법인사업자",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119967"
+      }
+     ]
+    },
+    "지역": {
+     "text": "전북특별자치도 본사 소재 필수, 지사 불가",
+     "ev": [
+      {
+       "text": "공고일 기준 전북특별자치도 본사 소재 게임 기업(지사 지원 불가)",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119967"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "총 사업비 10% 이상 현금 자기부담금 필수",
+     "ev": [
+      {
+       "text": "총 사업비의 10% 이상 자기부담금(현금) 매칭 필수 ※ 현물 불인정",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119967"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "협약일 이후 2개월내 신규 채용 미달성 시 협약 취소",
+     "ev": [
+      {
+       "text": "우선협약기업이협약일이후2개월내신규채용을미달성할시협약취소및예비",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119967"
+      }
+     ]
+    },
+    "의무2": {
+     "text": "사업기간 내 전북 본사 사업자등록 유지",
+     "ev": [
+      {
+       "text": "선정기업은 사업기간 내 전북특별자치도 본사 사업자등록 유지",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119967"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "bPBLN_000000000123841",
@@ -5414,7 +10598,7 @@
    "deadlineText": "상시 접수",
    "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123841",
    "applyUrl": "https://forms.gle/ZxQG52FxkrD54RFM9",
-   "contact": null,
+   "contact": "부산정보산업진흥원 게임산업팀 · 051-749-9181 · dhrguswn1@bipa.kr",
    "documents": null,
    "benefit": "법률·노무 전문가 1:1 무료 맞춤 상담(계약 검토, 인사 문제, 지식재산권 보호 등)",
    "ex": {
@@ -5505,7 +10689,69 @@
     "연령": []
    },
    "chk": null,
-   "collectedAt": "2026-11-20T12:19:14+09:00"
+   "collectedAt": "2026-11-20T12:19:14+09:00",
+   "summary": {
+    "text": "부산지역 게임 및 콘텐츠 기업 대상",
+    "ev": [
+     {
+      "text": "부산지역 게임 및 콘텐츠 기업",
+      "source": "본문",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123841"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "법률ㆍ노무 전문가 1:1 맞춤 상담 지원",
+     "ev": [
+      {
+       "text": "게임 관련 법률ㆍ노무 전문가 1:1 맞춤 상담을 지원해 드리는 사업입니다.",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123841"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "게임 및 콘텐츠 기업 대상",
+     "ev": [
+      {
+       "text": "부산지역 게임 및 콘텐츠 기업",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123841"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임 및 콘텐츠 분야 기업 대상",
+     "ev": [
+      {
+       "text": "부산지역 게임 및 콘텐츠 기업을 대상으로",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123841"
+      }
+     ]
+    },
+    "신분": {
+     "text": "기업 대상",
+     "ev": [
+      {
+       "text": "부산지역 게임 및 콘텐츠 기업",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123841"
+      }
+     ]
+    },
+    "지역": {
+     "text": "부산지역 기업 대상",
+     "ev": [
+      {
+       "text": "부산지역 게임 및 콘텐츠 기업",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123841"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "bPBLN_000000000127557",
@@ -5517,7 +10763,7 @@
    "deadlineText": "2026-11-01 ~ 2026-11-30",
    "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127557",
    "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127557",
-   "contact": null,
+   "contact": "한국콘텐츠진흥원 콘텐츠금융지원팀 · 02-6441-3658 · assess@kocca.kr / 서울문화콘텐츠금융센터 · 02-3297-8500",
    "documents": null,
    "benefit": "기술보증기금 보증을 통한 콘텐츠 프로젝트 제작(기획) 자금지원(최대 10억 원)",
    "ex": {
@@ -5622,7 +10868,69 @@
     "연령": []
    },
    "chk": null,
-   "collectedAt": "2026-11-20T12:19:14+09:00"
+   "collectedAt": "2026-11-20T12:19:14+09:00",
+   "summary": {
+    "text": "문화콘텐츠 제작사 대상(문화산업전문회사 제외)",
+    "ev": [
+     {
+      "text": "신청대상 : 문화콘텐츠 제작사(문화산업전문회사 제외)",
+      "source": "첨부",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127557"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "보증 방식 자금지원, 최대 10억 원",
+     "ev": [
+      {
+       "text": "지원금액(보증한도) : 최대 10억 원(평가등급 등에 따라 상이)",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127557"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "문화콘텐츠 제작사만 신청 가능",
+     "ev": [
+      {
+       "text": "신청대상 : 문화콘텐츠 제작사(문화산업전문회사 제외)",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127557"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임 · 방송 · 애니메이션 · 영화 · 음악 · 공연 등 분야",
+     "ev": [
+      {
+       "text": "업종(분야) : 게임, 방송(드라마‧예능), 애니메이션, 영화, 음악, 공연(뮤지컬‧ 콘서트),",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127557"
+      }
+     ]
+    },
+    "신분": {
+     "text": "문화콘텐츠 제작사, 문화산업전문회사 제외",
+     "ev": [
+      {
+       "text": "신청대상 : 문화콘텐츠 제작사(문화산업전문회사 제외)",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127557"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "제작비 대비 30% 이상 자금조달확정 필요",
+     "ev": [
+      {
+       "text": "제작비 대비 30% 이상 자금조달확정 필요(보증신청금액은 제외하며, 보증신청금액",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127557"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "bPBLN_000000000127612",
@@ -5634,8 +10942,66 @@
    "deadlineText": "2026-10-29 ~ 2026-11-20",
    "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127612",
    "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127612",
-   "contact": null,
-   "documents": null,
+   "contact": "구미전자정보기술원 가상융합산업지원센터 · 054-460-9107 · choisc@geri.re.kr · 054-460-9056 · hjshin@geri.re.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "참가신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "참가확약서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "기업정보의 제공･활용 및 이용동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "부가가치세 과세표준증명원",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "국세･지방세 납세증명서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "4대 사회보험 사업장 가입자명부",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "기업부설연구소/연구개발전담부서 인정서",
+     "group": "해당되면",
+     "note": "해당 시"
+    },
+    {
+     "id": "a9",
+     "name": "해외인증서 사본",
+     "group": "해당되면",
+     "note": "해당 시"
+    },
+    {
+     "id": "a10",
+     "name": "기업 및 제품 카달로그 등 소개자료(국/영문)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a11",
+     "name": "관련 인증서 등 사본",
+     "group": "해당되면"
+    }
+   ],
    "benefit": "MWC 2027 경상북도 공동 전시관 참가 및 통역·항공료·해외운송·홍보·현장 지원",
    "ex": {
     "종류": {
@@ -5720,7 +11086,69 @@
     "연령": []
    },
    "chk": null,
-   "collectedAt": "2026-11-20T12:19:14+09:00"
+   "collectedAt": "2026-11-20T12:19:14+09:00",
+   "summary": {
+    "text": "MWC·경북 주력산업 관련, 경북 소재 기업 대상",
+    "ev": [
+     {
+      "text": "5G, 통신 연결 기술, 게임, AI, 제조 DX, 디지털, UAM, 로봇 등 MWC 전시 성격 및 경북 주력산업과 관련된 기업으로 공고일 기준 본사/지사/공장/연구소의 소재지가 경북인 기업",
+      "source": "본문",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127612"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "공동 전시관·통역·항공료 등 전시 참가 지원",
+     "ev": [
+      {
+       "text": "공동 전시관, 통역, 항공료 지원, 해외운송 지원, 기업간담회, 홍보, 전시 현장 지원 및 기타 운영, 기업간 네트워킹 등 지원",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127612"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "경북에 본사·지사·공장·연구소 둔 기업",
+     "ev": [
+      {
+       "text": "공고일 기준 본사/지사/공장/연구소의 소재지가 경북인 기업",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127612"
+      }
+     ]
+    },
+    "분야": {
+     "text": "5G·AI·게임·로봇 등 MWC·경북 주력산업 관련 기업",
+     "ev": [
+      {
+       "text": "5G, 통신 연결 기술, 게임, AI, 제조 DX, 디지털, UAM, 로봇 등 MWC 전시 성격 및 경북 주력산업과 관련된 기업",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127612"
+      }
+     ]
+    },
+    "신분": {
+     "text": "중소기업 대상",
+     "ev": [
+      {
+       "text": "지원 대상 칸: 중소기업",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127612"
+      }
+     ]
+    },
+    "지역": {
+     "text": "공고일 기준 경북 소재 기업",
+     "ev": [
+      {
+       "text": "공고일 기준 본사/지사/공장/연구소의 소재지가 경북인 기업",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127612"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "k326D00034009",
@@ -5732,8 +11160,97 @@
    "deadlineText": null,
    "sourceUrl": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034009&menuNo=204104",
    "applyUrl": "https://pms.kocca.kr",
-   "contact": null,
-   "documents": null,
+   "contact": "게임기반조성팀 · 031-759-2022 · hellokhe@kocca.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "신청서 및 표준양식(지원자 기입 방식)_양식 1",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "사업계획서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "발표용 요약자료",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a4",
+     "name": "법인등기부등본",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a5",
+     "name": "정관(또는 설립근거 법령)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a6",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a7",
+     "name": "최근 3년 결산서·재무제표·감사보고서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a8",
+     "name": "등기사항전부증명서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a9",
+     "name": "건축물대장",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a10",
+     "name": "토지대장",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a11",
+     "name": "토지이용계획확인서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a12",
+     "name": "안전점검결과서(내진성능평가 포함)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a13",
+     "name": "계약서 사본 또는 실적증명서(원본대조필)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a14",
+     "name": "결격사유없음 확인서(자가진단 확인서_콘진원 제공)",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a15",
+     "name": "세부 배치도·평면도·조감도",
+     "group": "해당되면",
+     "note": "선택 사항"
+    },
+    {
+     "id": "a16",
+     "name": "신탁원부·리츠 관련 계약서",
+     "group": "해당되면",
+     "note": "신탁부지인 경우"
+    },
+    {
+     "id": "a17",
+     "name": "정비사업 공공기여 관련 지자체 협의문서",
+     "group": "해당되면",
+     "note": "해당 시"
+    }
+   ],
    "benefit": "게임박물관 조성 간접보조사업비(설계비·운영비 등) 지원 및 운영사업자 선정",
    "ex": {
     "종류": {
@@ -5837,7 +11354,69 @@
     "연령": []
    },
    "chk": null,
-   "collectedAt": "2026-11-20T12:19:14+09:00"
+   "collectedAt": "2026-11-20T12:19:14+09:00",
+   "summary": {
+    "text": "비영리법인 · 지자체 등 국고보조금 집행 가능한 기관 대상",
+    "ev": [
+     {
+      "text": "(형태) 주관기관은 아래에 해당하는 법인 또는 기관으로서, 국고보조금 집행·정산 및 협약 이행이 가능한 기관",
+      "source": "본문",
+      "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034009&menuNo=204104"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "1개 간접보조사업자 선정",
+     "ev": [
+      {
+       "text": "(선정 규모) 1개 간접보조사업자",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034009&menuNo=204104"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "국고보조금 집행·정산 가능한 법인 또는 기관",
+     "ev": [
+      {
+       "text": "주관기관은 아래에 해당하는 법인 또는 기관으로서, 국고보조금 집행·정산 및 협약 이행이 가능한 기관",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034009&menuNo=204104"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임박물관 조성·운영 역량 갖춘 비영리법인",
+     "ev": [
+      {
+       "text": "그 밖에 게임박물관 조성 및 운영 역량을 갖춘 비영리법인",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034009&menuNo=204104"
+      }
+     ]
+    },
+    "신분": {
+     "text": "비영리 · 공익 · 학교 · 재단 · 사단법인 대상",
+     "ev": [
+      {
+       "text": "비영리법인, 공익법인, 학교법인, 재단법인, 사단법인",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034009&menuNo=204104"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "20년 이상 장기 무상 사용 가능한 토지·건축물 필요",
+     "ev": [
+      {
+       "text": "20년 이상 장기 무상 사용이 가능하고, 운영사업자 변경 또는 소유권 변동 시 관련 사용권 권리·의무 승계가 가능한 토지 및 건축물",
+       "source": "본문",
+       "url": "https://www.kocca.kr/kocca/pims/view.do?intcNo=326D00034009&menuNo=204104"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s179682",
@@ -5849,7 +11428,7 @@
    "deadlineText": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179682",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179682",
-   "contact": null,
+   "contact": "에픽로그협동조합 · 070-7760-1030 · manager@epiclog.kr",
    "documents": null,
    "benefit": "총 5,000만 원 상당 공간 맞춤형 방탈출 게임 무상 제작(라이선스·홍보 포함)",
    "ex": {
@@ -5945,7 +11524,69 @@
     "연령": []
    },
    "chk": null,
-   "collectedAt": "2026-11-20T12:20:47+09:00"
+   "collectedAt": "2026-11-20T12:20:47+09:00",
+   "summary": {
+    "text": "서울 소재 박물관·전시관·공원·유휴공간 등 운영자 대상",
+    "ev": [
+     {
+      "text": "서울 소재 박물관, 전시관, 공원, 유휴공간 등을 운영하는 개인·단체·기관·기업을 대상으로, 총 5,000만 원 상당의 공간 맞춤형 방탈출 게임을 무상으로 제작해 드립니다.",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179682"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "방탈출 게임 무상 제작 지원",
+     "ev": [
+      {
+       "text": "총 5,000만 원 상당의 공간 맞춤형 방탈출 게임을 무상으로 제작해 드립니다.",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179682"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "기업·기관·개인 모두 신청 가능",
+     "ev": [
+      {
+       "text": "아래 주제 중 1개에 해당하는 기업 / 기관 / 개인",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179682"
+      }
+     ]
+    },
+    "분야": {
+     "text": "박물관·전시관·공원·유휴공간 등 운영 분야",
+     "ev": [
+      {
+       "text": "서울 소재 박물관, 전시관, 공원, 유휴공간 등을 운영하는 개인·단체·기관·기업을 대상으로",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179682"
+      }
+     ]
+    },
+    "신분": {
+     "text": "공간을 운영하는 개인·단체·기관·기업 대상",
+     "ev": [
+      {
+       "text": "서울 소재 박물관, 전시관, 공원, 유휴공간 등을 운영하는 개인·단체·기관·기업을 대상으로",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179682"
+      }
+     ]
+    },
+    "지역": {
+     "text": "서울 소재 공간 필요",
+     "ev": [
+      {
+       "text": "서울 소재 박물관, 전시관, 공원, 유휴공간 등을 운영하는 개인·단체·기관·기업을 대상으로",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179682"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s179794",
@@ -5957,7 +11598,7 @@
    "deadlineText": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179794",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179794",
-   "contact": null,
+   "contact": "서울경제진흥원 게임팀 · 02-2124-2907 · gamecenter@sba.seoul.kr",
    "documents": null,
    "benefit": "전문가 1:1 IR 컨설팅(2회 이상) 및 게임 분야 전문 투자자 대상 프라이빗 IR 피칭 기회",
    "ex": {
@@ -6087,7 +11728,104 @@
     "연령": []
    },
    "chk": null,
-   "collectedAt": "2026-11-20T12:20:47+09:00"
+   "collectedAt": "2026-11-20T12:20:47+09:00",
+   "summary": {
+    "text": "투자유치를 희망하는 서울 소재 게임개발사 대상, 모집마감일 기준 사업자 등록 필요",
+    "ev": [
+     {
+      "text": "모집대상: 투자유치를 희망하는 서울 소재 게임개발사",
+      "source": "첨부",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179794"
+     },
+     {
+      "text": "※ 모집마감일 기준 사업자 등록이 완료된 기업만 신청 가능",
+      "source": "첨부",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179794"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "전문가 1:1 IR 컨설팅 및 투자자 대상 IR 기회 제공",
+     "ev": [
+      {
+       "text": "전문가 1:1 매칭 IR 컨설팅 및 투자자를 대상으로 실전 투자유치 IR 기회를 제공하는 지원사업의",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179794"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "모집마감일 기준 사업자 등록 완료 필요",
+     "ev": [
+      {
+       "text": "※ 모집마감일 기준 사업자 등록이 완료된 기업만 신청 가능",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179794"
+      }
+     ]
+    },
+    "분야": {
+     "text": "투자유치 희망 서울 소재 게임개발사 대상",
+     "ev": [
+      {
+       "text": "모집대상: 투자유치를 희망하는 서울 소재 게임개발사",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179794"
+      }
+     ]
+    },
+    "소속": {
+     "text": "최근 3년(2024~2026)간 SBA 게임팀 지원사업 선정 기업 가산점 (1점)",
+     "ev": [
+      {
+       "text": "- 가산점  - 최근 3년(2024~2026)간 SBA 게임팀에서 실시한 지원사업 선정 기업 (1점)",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179794"
+      }
+     ]
+    },
+    "신분": {
+     "text": "서울 소재 게임개발사(법인/개인사업자) 대상",
+     "ev": [
+      {
+       "text": "투자 유치를 희망하는 서울 소재 게임개발사(법인/개인사업자)",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179794"
+      }
+     ]
+    },
+    "지역": {
+     "text": "서울 소재 증빙 가능한 기업 대상",
+     "ev": [
+      {
+       "text": "법인사업자: 사업자등록증 또는 법인등기부등본을 통해 서울 소재를 증빙 가능한 기업",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179794"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "선정 시 IR 컨설팅 및 프라이빗 IR 필수 참여",
+     "ev": [
+      {
+       "text": "최종 선정기업은 IR 컨설팅 및 본행사 프라이빗 IR에 필히 참여해야 함",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179794"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "게임콘텐츠 전시·시연 불가능 시 지원 제한",
+     "ev": [
+      {
+       "text": "기획 혹은 제작 단계로서 게임콘텐츠의 원활한 전시 및 시연이 불가능한 경우",
+       "source": "첨부",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179794"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "s179891",
@@ -6099,8 +11837,19 @@
    "deadlineText": null,
    "sourceUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891",
    "applyUrl": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891",
-   "contact": null,
-   "documents": null,
+   "contact": "디캠프 글로벌사업팀 · 0220301125 / dcampresource@dcamp.kr",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "온라인 신청서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "영문 또는 일본어 IR자료",
+     "group": "꼭 낼"
+    }
+   ],
    "benefit": "GENDA Capital 온라인·대면 투자 미팅 및 후속 투자 검토, GENDA 그룹 사업 협력 기회, 일본 진출 피칭 지원",
    "ex": {
     "종류": {
@@ -6215,7 +11964,79 @@
     "연령": []
    },
    "chk": null,
-   "collectedAt": "2026-12-06T00:58:37+09:00"
+   "collectedAt": "2026-12-06T00:58:37+09:00",
+   "summary": {
+    "text": "Seed~Series A 단계 엔터테인먼트 분야 스타트업 대상",
+    "ev": [
+     {
+      "text": "Seed~Series A 단계 엔터테인먼트 분야 스타트업",
+      "source": "본문",
+      "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "투자 상담 및 일본 진출 지원",
+     "ev": [
+      {
+       "text": "GENDA Capital 투자 상담 및 일본 진출 지원",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "Seed~Series A 단계 스타트업 대상",
+     "ev": [
+      {
+       "text": "Seed~Series A 단계 엔터테인먼트 분야 스타트업",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+      }
+     ]
+    },
+    "분야": {
+     "text": "엔터테인먼트 분야 스타트업",
+     "ev": [
+      {
+       "text": "Seed~Series A 단계 엔터테인먼트 분야 스타트업",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+      }
+     ]
+    },
+    "신분": {
+     "text": "Seed~Series A 단계 스타트업",
+     "ev": [
+      {
+       "text": "Seed~Series A 단계 엔터테인먼트 분야 스타트업",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+      }
+     ]
+    },
+    "의무0": {
+     "text": "온라인 및 대면 투자 미팅 참석 가능",
+     "ev": [
+      {
+       "text": "온라인 및 대면 투자 미팅 참석 가능 기업",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+      }
+     ]
+    },
+    "의무1": {
+     "text": "영문 또는 일본어 IR자료 제출 필수",
+     "ev": [
+      {
+       "text": "영문 또는 일본어 IR자료 제출 필수",
+       "source": "본문",
+       "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "bPBLN_000000000122428",
@@ -6227,8 +12048,24 @@
    "deadlineText": "예산 소진시까지",
    "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428",
    "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428",
-   "contact": null,
-   "documents": null,
+   "contact": "한국콘텐츠진흥원 · 02-2016-4169",
+   "documents": [
+    {
+     "id": "a1",
+     "name": "참가신청서 및 개인정보수집‧이용‧제공 동의서",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a2",
+     "name": "사업자등록증",
+     "group": "꼭 낼"
+    },
+    {
+     "id": "a3",
+     "name": "4대 보험 가입자 명부(제출시점 기준)",
+     "group": "꼭 낼"
+    }
+   ],
    "benefit": "기업별 기초진단 및 맞춤형 노무 종합컨설팅(최대 5회), 결과보고서 및 상시·사후 상담 (참가비용 전액 지원)",
    "ex": {
     "종류": {
@@ -6320,7 +12157,64 @@
     "연령": []
    },
    "chk": null,
-   "collectedAt": "2026-12-06T00:58:37+09:00"
+   "collectedAt": "2026-12-06T00:58:37+09:00",
+   "summary": {
+    "text": "콘텐츠 분야 중소기업(개인/법인사업자) 대상",
+    "ev": [
+     {
+      "text": "지원대상 : 콘텐츠 기업(개인/법인사업자)",
+      "source": "첨부",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428"
+     },
+     {
+      "text": "중소기업기본법 시행령 제8조에 따른 중소기업이 아닌 경우 신청 불가",
+      "source": "본문",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "기업별 최대 5회 노무 종합컨설팅 제공",
+     "ev": [
+      {
+       "text": "기업별 기초진단, 수요 맞춤형 노무 종합컨설팅 제공(기업별 최대 5회 예정)",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "개인 또는 법인사업자 필요",
+     "ev": [
+      {
+       "text": "지원대상 : 콘텐츠 기업(개인/법인사업자)",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428"
+      }
+     ]
+    },
+    "분야": {
+     "text": "방송 · 출판 · 게임 등 콘텐츠 분야 기업",
+     "ev": [
+      {
+       "text": "※ 콘텐츠 기업 : 방송, 출판, 만화, 음악, 게임, 애니메이션, 캐릭터, 콘텐츠솔루션, 공연 등",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428"
+      }
+     ]
+    },
+    "신분": {
+     "text": "콘텐츠 기업(개인/법인사업자) 대상",
+     "ev": [
+      {
+       "text": "지원대상 : 콘텐츠 기업(개인/법인사업자)",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122428"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "bPBLN_000000000128246",
@@ -6332,7 +12226,7 @@
    "deadlineText": "2026-12-01 ~ 2026-12-18",
    "sourceUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246",
    "applyUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246",
-   "contact": null,
+   "contact": "한국콘텐츠진흥원 콘텐츠금융지원팀 · 02-6441-3658 · assess@kocca.kr / 서울문화콘텐츠금융센터 · 02-3297-8500",
    "documents": null,
    "benefit": "콘텐츠 기획·제작 자금 보증 최대 10억원 지원",
    "ex": {
@@ -6420,8 +12314,61 @@
     "연령": []
    },
    "chk": null,
-   "collectedAt": "2026-12-06T00:58:37+09:00"
+   "collectedAt": "2026-12-06T00:58:37+09:00",
+   "summary": {
+    "text": "문화콘텐츠 제작사 대상(문화산업전문회사 제외)",
+    "ev": [
+     {
+      "text": "신청대상 : 문화콘텐츠 제작사(문화산업전문회사 제외)",
+      "source": "첨부",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246"
+     }
+    ]
+   },
+   "condSummary": {
+    "종류": {
+     "text": "보증한도 최대 10억 원 지원",
+     "ev": [
+      {
+       "text": "지원금액 (보증한도 ) : 최대 10억 원 (평가등급 등에 따라 상이 )",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246"
+      }
+     ]
+    },
+    "사업자": {
+     "text": "문화콘텐츠 제작사 대상",
+     "ev": [
+      {
+       "text": "신청대상 : 문화콘텐츠 제작사(문화산업전문회사 제외)",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246"
+      }
+     ]
+    },
+    "분야": {
+     "text": "게임 · 방송 · 애니메이션 · 영화 · 음악 · 공연 등 분야",
+     "ev": [
+      {
+       "text": "업종(분야) : 게임, 방송(드라마‧예능), 애니메이션, 영화, 음악, 공연(뮤지컬‧ 콘서트),",
+       "source": "본문",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246"
+      }
+     ]
+    },
+    "신분": {
+     "text": "문화산업전문회사 제외한 제작사 대상",
+     "ev": [
+      {
+       "text": "신청대상 : 문화콘텐츠 제작사(문화산업전문회사 제외)",
+       "source": "첨부",
+       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128246"
+      }
+     ]
+    }
+   }
   }
  ],
- "freshAt": "2026-12-06T00:58:37+09:00"
+ "freshAt": "2026-12-06T00:58:37+09:00",
+ "enrichedAt": "2026-12-10T17:49:30+09:00"
 }
